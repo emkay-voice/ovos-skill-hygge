@@ -1,0 +1,8 @@
+hora de hygge
+vamos a ponernos cómodos
+(muestra|inicia) el salvapantallas
+(muestra|inicia) un salvapantallas
+(muestra|inicia) {scene} como salvapantallas
+salvapantallas con {scene}
+cambia el salvapantallas a {scene}
+muestra {scene} en la pantalla

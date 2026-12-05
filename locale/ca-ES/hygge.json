@@ -1,0 +1,120 @@
+{
+ "scenes": {
+  "xfishtank": {
+   "name": "xfishtank",
+   "names": [
+    "la peixera",
+    "l'aquari antic"
+   ],
+   "text": "Els peixos originals de xfishtank, el clàssic aquari d'X11 de 1988, nedant sobre una pantalla blava."
+  },
+  "aquarium": {
+   "name": "l'aquari",
+   "names": [
+    "aquari",
+    "peixos daurats",
+    "els peixos daurats",
+    "els peixos"
+   ],
+   "text": "Peixos daurats que neden entre les algues, amb bombolles i llum des de dalt."
+  },
+  "candle": {
+   "name": "l'espelma",
+   "names": [
+    "espelma",
+    "una espelma"
+   ],
+   "text": "Una espelma que crema tranquil·la sobre la taula."
+  },
+  "calendar_candle": {
+   "name": "l'espelma d'advent",
+   "names": [
+    "espelma d'advent",
+    "espelma calendari"
+   ],
+   "text": "L'espelma calendari, consumida fins a la data d'avui. Al desembre, fins a la nit de Nadal."
+  },
+  "advent_wreath": {
+   "name": "la corona d'advent",
+   "names": [
+    "corona d'advent",
+    "la corona"
+   ],
+   "text": "Quatre espelmes en una corona d'avet, una més encesa cada diumenge d'advent."
+  },
+  "snow": {
+   "name": "la neu",
+   "names": [
+    "neu",
+    "nevada",
+    "el carrer nevat"
+   ],
+   "text": "Neu que cau de nit sobre un carreró, llum a les finestres - i de tant en tant passa volant el Pare Noel. De desembre a febrer."
+  },
+  "rain": {
+   "name": "la pluja",
+   "names": [
+    "pluja",
+    "pluja a la finestra"
+   ],
+   "text": "Pluja al vidre, amb els llums de fora borrosos al capvespre."
+  },
+  "night_sky": {
+   "name": "el cel estrellat",
+   "names": [
+    "estrelles",
+    "les estrelles",
+    "cel nocturn",
+    "la lluna"
+   ],
+   "text": "Les estrelles girant a poc a poc, un estel fugaç de tant en tant, i la lluna tal com és aquesta nit."
+  },
+  "aurora": {
+   "name": "l'aurora boreal",
+   "names": [
+    "aurora boreal",
+    "aurores boreals"
+   ],
+   "text": "Cortines de llum verdes i violetes sobre un llac en calma. D'octubre a març."
+  },
+  "lava_lamp": {
+   "name": "el llum de lava",
+   "names": [
+    "llum de lava",
+    "lava"
+   ],
+   "text": "Tota la pantalla és un llum de lava: cera calenta que puja, s'uneix i torna a baixar."
+  },
+  "grandfather_clock": {
+   "name": "el rellotge antic",
+   "names": [
+    "rellotge antic",
+    "el rellotge",
+    "rellotge de peu",
+    "rellotge de bornholm"
+   ],
+   "text": "L'esfera pintada d'un vell rellotge de Bornholm, que dona l'hora."
+  }
+ },
+ "say": {
+  "showing": [
+   "Hora de hygge.",
+   "Posem-nos còmodes.",
+   "Aquí ho tens."
+  ],
+  "lit": [
+   "Fet, he encès {name}.",
+   "He encès {name}."
+  ],
+  "blown": [
+   "Fuuu.",
+   "Ja està apagada.",
+   "Bona nit, flameta."
+  ],
+  "no_candle": "Ara mateix no hi ha cap espelma encesa.",
+  "list": "Puc mostrar {list}.",
+  "and": "i",
+  "off": "D'acord, sense estalvi de pantalla.",
+  "on": "L'estalvi de pantalla està activat. Apareix després de {minutes} minuts de calma."
+ }
+}

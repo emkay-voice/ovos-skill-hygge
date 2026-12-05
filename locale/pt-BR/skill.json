@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-hygge.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-hygge",
+  "package_name": "ovos-skill-hygge",
+  "pip_spec": "ovos-skill-hygge",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Hygge",
+  "description": "Algo aconchegante na tela quando não acontece mais nada: os peixes do xfishtank, uma vela, a vela do Advento, a coroa do Advento, neve, chuva na janela, o céu estrelado, auroras boreais, lava ou um mostrador de relógio antigo. Sai da frente assim que você fala com o assistente.",
+  "examples": [
+    "hora do hygge",
+    "acenda uma vela",
+    "assopre a vela",
+    "acenda a coroa do advento",
+    "mostre o aquário como protetor de tela",
+    "quais protetores de tela você tem?",
+    "desligue o protetor de tela"
+  ],
+  "tags": [
+    "emkay",
+    "protetor de tela",
+    "hygge",
+    "aconchegante",
+    "natal"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-hygge/main/icon.png"
+}

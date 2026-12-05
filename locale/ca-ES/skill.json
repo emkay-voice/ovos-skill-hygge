@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-hygge.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-hygge",
+  "package_name": "ovos-skill-hygge",
+  "pip_spec": "ovos-skill-hygge",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Hygge",
+  "description": "Alguna cosa acollidora a la pantalla quan no passa res més: els peixos de xfishtank, una espelma, l'espelma d'advent, la corona d'advent, neu, pluja a la finestra, el cel estrellat, aurores boreals, lava o una esfera de rellotge antiga. S'aparta tan bon punt parles amb l'assistent.",
+  "examples": [
+    "hora de hygge",
+    "encén una espelma",
+    "bufa l'espelma",
+    "encén la corona d'advent",
+    "mostra l'aquari com a estalvi de pantalla",
+    "quins estalvis de pantalla tens?",
+    "desactiva l'estalvi de pantalla"
+  ],
+  "tags": [
+    "emkay",
+    "estalvi de pantalla",
+    "hygge",
+    "acollidor",
+    "nadal"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-hygge/main/icon.png"
+}

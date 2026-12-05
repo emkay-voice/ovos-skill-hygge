@@ -1,0 +1,121 @@
+{
+ "scenes": {
+  "xfishtank": {
+   "name": "xfishtank",
+   "names": [
+    "le bocal",
+    "le vieil aquarium"
+   ],
+   "text": "Les poissons d'origine de xfishtank, l'aquarium X11 classique de 1988, qui traversent un écran bleu."
+  },
+  "aquarium": {
+   "name": "l'aquarium",
+   "names": [
+    "aquarium",
+    "poissons rouges",
+    "les poissons rouges",
+    "les poissons"
+   ],
+   "text": "Des poissons rouges qui nagent entre les algues, avec des bulles et la lumière d'en haut."
+  },
+  "candle": {
+   "name": "la bougie",
+   "names": [
+    "bougie",
+    "une bougie",
+    "chandelle"
+   ],
+   "text": "Une bougie qui brûle tranquillement sur la table."
+  },
+  "calendar_candle": {
+   "name": "la bougie calendrier",
+   "names": [
+    "bougie calendrier",
+    "bougie de l'avent"
+   ],
+   "text": "La bougie calendrier, consumée jusqu'à la date du jour. En décembre, jusqu'au réveillon de Noël."
+  },
+  "advent_wreath": {
+   "name": "la couronne de l'Avent",
+   "names": [
+    "couronne de l'avent",
+    "la couronne"
+   ],
+   "text": "Quatre bougies dans une couronne de sapin, une de plus allumée chaque dimanche de l'Avent."
+  },
+  "snow": {
+   "name": "la neige",
+   "names": [
+    "neige",
+    "chute de neige",
+    "la rue enneigée"
+   ],
+   "text": "La neige qui tombe le soir sur une petite rue, de la lumière aux fenêtres - et de temps en temps le père Noël passe dans le ciel. De décembre à février."
+  },
+  "rain": {
+   "name": "la pluie",
+   "names": [
+    "pluie",
+    "pluie sur la vitre"
+   ],
+   "text": "La pluie sur la vitre, les lumières du dehors floues dans le crépuscule."
+  },
+  "night_sky": {
+   "name": "le ciel étoilé",
+   "names": [
+    "étoiles",
+    "les étoiles",
+    "ciel nocturne",
+    "la lune"
+   ],
+   "text": "Les étoiles qui tournent lentement, une étoile filante de temps en temps, et la lune telle qu'elle est cette nuit."
+  },
+  "aurora": {
+   "name": "les aurores boréales",
+   "names": [
+    "aurores boréales",
+    "aurore boréale"
+   ],
+   "text": "Des rideaux de lumière verts et violets au-dessus d'un lac tranquille. D'octobre à mars."
+  },
+  "lava_lamp": {
+   "name": "la lampe à lave",
+   "names": [
+    "lampe à lave",
+    "lave"
+   ],
+   "text": "Tout l'écran est une lampe à lave : de la cire chaude qui monte, se mêle et redescend."
+  },
+  "grandfather_clock": {
+   "name": "la vieille horloge",
+   "names": [
+    "vieille horloge",
+    "l'horloge",
+    "horloge comtoise",
+    "horloge de bornholm"
+   ],
+   "text": "Le cadran peint d'une vieille horloge de Bornholm, qui donne l'heure."
+  }
+ },
+ "say": {
+  "showing": [
+   "C'est l'heure du hygge.",
+   "On se fait un moment douillet.",
+   "Voilà."
+  ],
+  "lit": [
+   "Voilà, j'ai allumé {name}.",
+   "J'ai allumé {name}."
+  ],
+  "blown": [
+   "Pfff.",
+   "Et voilà, éteinte.",
+   "Bonne nuit, petite flamme."
+  ],
+  "no_candle": "Aucune bougie n'est allumée pour l'instant.",
+  "list": "Je peux montrer {list}.",
+  "and": "et",
+  "off": "D'accord, pas d'économiseur d'écran.",
+  "on": "L'économiseur d'écran est activé. Il arrive après {minutes} minutes de calme."
+ }
+}

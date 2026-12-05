@@ -1,0 +1,122 @@
+{
+ "scenes": {
+  "xfishtank": {
+   "name": "xfishtank",
+   "names": [
+    "the fish tank",
+    "fish tank",
+    "the old aquarium"
+   ],
+   "text": "The original fish from xfishtank, the classic X11 aquarium from 1988, swimming across a blue screen."
+  },
+  "aquarium": {
+   "name": "the aquarium",
+   "names": [
+    "aquarium",
+    "goldfish",
+    "the goldfish",
+    "the fish"
+   ],
+   "text": "Goldfish swimming to and fro among seaweed, with bubbles and light from above."
+  },
+  "candle": {
+   "name": "the candle",
+   "names": [
+    "candle",
+    "a candle",
+    "candle light"
+   ],
+   "text": "A candle burning quietly on the table."
+  },
+  "calendar_candle": {
+   "name": "the calendar candle",
+   "names": [
+    "calendar candle",
+    "advent candle"
+   ],
+   "text": "The calendar candle, burnt down to today's date. In December, until Christmas Eve."
+  },
+  "advent_wreath": {
+   "name": "the advent wreath",
+   "names": [
+    "advent wreath",
+    "the wreath"
+   ],
+   "text": "Four candles in a ring of fir, one more lit each Sunday in advent."
+  },
+  "snow": {
+   "name": "the snow",
+   "names": [
+    "snow",
+    "snowfall",
+    "the snowy street"
+   ],
+   "text": "Snow falling over a little street at night, light in the windows - and now and then Father Christmas flies by. December to February."
+  },
+  "rain": {
+   "name": "the rain",
+   "names": [
+    "rain",
+    "rain on the window"
+   ],
+   "text": "Rain on the window pane, the lights outside blurred in the dusk."
+  },
+  "night_sky": {
+   "name": "the night sky",
+   "names": [
+    "night sky",
+    "the stars",
+    "stars",
+    "the moon"
+   ],
+   "text": "The stars turning slowly, a shooting star now and then, and the moon as it is tonight."
+  },
+  "aurora": {
+   "name": "the northern lights",
+   "names": [
+    "northern lights",
+    "aurora"
+   ],
+   "text": "Green and violet curtains of light over a still lake. October to March."
+  },
+  "lava_lamp": {
+   "name": "the lava lamp",
+   "names": [
+    "lava lamp",
+    "lava"
+   ],
+   "text": "The whole screen a lava lamp: warm wax rising, merging and sinking again."
+  },
+  "grandfather_clock": {
+   "name": "the old clock",
+   "names": [
+    "old clock",
+    "the clock",
+    "grandfather clock",
+    "bornholm clock"
+   ],
+   "text": "The painted face of an old Bornholm clock, showing the time."
+  }
+ },
+ "say": {
+  "showing": [
+   "Hygge time.",
+   "Let's make it cosy.",
+   "Here you go."
+  ],
+  "lit": [
+   "There - {name} is lit.",
+   "I've lit {name}."
+  ],
+  "blown": [
+   "Whoosh.",
+   "Out it goes.",
+   "Good night, little flame."
+  ],
+  "no_candle": "There's no candle lit right now.",
+  "list": "I can show {list}.",
+  "and": "and",
+  "off": "All right, no screensaver.",
+  "on": "The screensaver is on. It comes after {minutes} quiet minutes."
+ }
+}

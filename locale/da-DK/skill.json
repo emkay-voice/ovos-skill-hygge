@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-hygge.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-hygge",
+  "package_name": "ovos-skill-hygge",
+  "pip_spec": "ovos-skill-hygge",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Hygge",
+  "description": "Noget hyggeligt på skærmen, når der ikke sker andet: fiskene fra xfishtank, et stearinlys, kalenderlyset, adventskransen, sne, regn på ruden, stjernehimlen, nordlys, lava eller en gammel urskive. Den træder til side, så snart du taler til assistenten.",
+  "examples": [
+    "hyggetid",
+    "tænd et lys",
+    "pust lyset ud",
+    "tænd adventskransen",
+    "vis akvariet som pauseskærm",
+    "hvilke pauseskærme har du?",
+    "slå pauseskærmen fra"
+  ],
+  "tags": [
+    "emkay",
+    "pauseskærm",
+    "hygge",
+    "jul",
+    "afslapning"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-hygge/main/icon.png"
+}

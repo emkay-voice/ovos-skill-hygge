@@ -1,0 +1,137 @@
+{
+ "controlpanel": 1,
+ "id": "hygge",
+ "title": "hygge.title",
+ "group": "everyday",
+ "order": 70,
+ "icon": "controlpanel.svg",
+ "pictures": "images",
+ "bus": "ovos.hygge.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "hygge.intro"
+  },
+  {
+   "type": "list",
+   "heading": "hygge.scenes",
+   "query": "ovos.hygge.scenes",
+   "key": "id",
+   "title": "{name}",
+   "text": "{text}",
+   "picture": "picture",
+   "refresh": 10,
+   "actions": [
+    {
+     "label": "hygge.show_now",
+     "send": "ovos.hygge.show",
+     "done": "hygge.shown"
+    },
+    {
+     "label": "hygge.use",
+     "send": "ovos.hygge.use",
+     "done": "hygge.used"
+    }
+   ]
+  },
+  {
+   "type": "actions",
+   "actions": [
+    {
+     "label": "hygge.hide",
+     "send": "ovos.hygge.hide"
+    }
+   ]
+  },
+  {
+   "type": "form",
+   "heading": "hygge.settings",
+   "save": {
+    "settings": true
+   },
+   "fields": [
+    {
+     "name": "enabled",
+     "label": "hygge.enabled",
+     "type": "checkbox",
+     "default": true
+    },
+    {
+     "name": "idle_minutes",
+     "label": "hygge.idle_minutes",
+     "type": "slider",
+     "default": 5,
+     "min": 1,
+     "max": 60,
+     "step": 1
+    },
+    {
+     "name": "scene",
+     "label": "hygge.scene",
+     "type": "select",
+     "default": "auto",
+     "hint": "hygge.scene_hint",
+     "options": [
+      {
+       "value": "auto",
+       "label": "hygge.auto"
+      },
+      {
+       "value": "xfishtank",
+       "label": "hygge.scene.xfishtank"
+      },
+      {
+       "value": "aquarium",
+       "label": "hygge.scene.aquarium"
+      },
+      {
+       "value": "candle",
+       "label": "hygge.scene.candle"
+      },
+      {
+       "value": "calendar_candle",
+       "label": "hygge.scene.calendar_candle"
+      },
+      {
+       "value": "advent_wreath",
+       "label": "hygge.scene.advent_wreath"
+      },
+      {
+       "value": "snow",
+       "label": "hygge.scene.snow"
+      },
+      {
+       "value": "rain",
+       "label": "hygge.scene.rain"
+      },
+      {
+       "value": "night_sky",
+       "label": "hygge.scene.night_sky"
+      },
+      {
+       "value": "aurora",
+       "label": "hygge.scene.aurora"
+      },
+      {
+       "value": "lava_lamp",
+       "label": "hygge.scene.lava_lamp"
+      },
+      {
+       "value": "grandfather_clock",
+       "label": "hygge.scene.grandfather_clock"
+      }
+     ]
+    },
+    {
+     "name": "change_minutes",
+     "label": "hygge.change_minutes",
+     "type": "slider",
+     "default": 15,
+     "min": 1,
+     "max": 120,
+     "step": 1
+    }
+   ]
+  }
+ ]
+}

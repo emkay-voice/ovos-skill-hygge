@@ -1,0 +1,122 @@
+{
+ "scenes": {
+  "xfishtank": {
+   "name": "xfishtank",
+   "names": [
+    "das Fischbecken",
+    "das alte Aquarium"
+   ],
+   "text": "Die originalen Fische aus xfishtank, dem klassischen X11-Aquarium von 1988, die über einen blauen Bildschirm schwimmen."
+  },
+  "aquarium": {
+   "name": "das Aquarium",
+   "names": [
+    "Aquarium",
+    "Goldfische",
+    "die Goldfische",
+    "die Fische"
+   ],
+   "text": "Goldfische, die zwischen Seetang hin und her schwimmen, mit Blasen und Licht von oben."
+  },
+  "candle": {
+   "name": "die Kerze",
+   "names": [
+    "Kerze",
+    "eine Kerze",
+    "Kerzenlicht"
+   ],
+   "text": "Eine Kerze, die still auf dem Tisch brennt."
+  },
+  "calendar_candle": {
+   "name": "die Kalenderkerze",
+   "names": [
+    "Kalenderkerze",
+    "Adventskalenderkerze"
+   ],
+   "text": "Die Kalenderkerze, bis zum heutigen Datum heruntergebrannt. Im Dezember, bis Heiligabend."
+  },
+  "advent_wreath": {
+   "name": "den Adventskranz",
+   "names": [
+    "Adventskranz",
+    "der Adventskranz",
+    "den Kranz"
+   ],
+   "text": "Vier Kerzen in einem Kranz aus Tanne, an jedem Adventssonntag brennt eine mehr."
+  },
+  "snow": {
+   "name": "den Schnee",
+   "names": [
+    "Schnee",
+    "Schneefall",
+    "die verschneite Straße"
+   ],
+   "text": "Schnee, der abends über eine kleine Straße fällt, Licht in den Fenstern - und ab und zu fliegt der Weihnachtsmann vorbei. Dezember bis Februar."
+  },
+  "rain": {
+   "name": "den Regen",
+   "names": [
+    "Regen",
+    "Regen am Fenster"
+   ],
+   "text": "Regen an der Fensterscheibe, die Lichter draußen verschwommen in der Dämmerung."
+  },
+  "night_sky": {
+   "name": "den Sternenhimmel",
+   "names": [
+    "Sterne",
+    "die Sterne",
+    "Nachthimmel",
+    "den Mond"
+   ],
+   "text": "Die Sterne, die sich langsam drehen, ab und zu eine Sternschnuppe, und der Mond, wie er heute Nacht steht."
+  },
+  "aurora": {
+   "name": "das Polarlicht",
+   "names": [
+    "Polarlicht",
+    "Nordlicht"
+   ],
+   "text": "Grüne und violette Lichtvorhänge über einem stillen See. Oktober bis März."
+  },
+  "lava_lamp": {
+   "name": "die Lavalampe",
+   "names": [
+    "Lavalampe",
+    "Lava"
+   ],
+   "text": "Der ganze Bildschirm ist eine Lavalampe: warmes Wachs, das aufsteigt, verschmilzt und wieder sinkt."
+  },
+  "grandfather_clock": {
+   "name": "die alte Uhr",
+   "names": [
+    "alte Uhr",
+    "die Uhr",
+    "Standuhr",
+    "Bornholmer Uhr"
+   ],
+   "text": "Das bemalte Zifferblatt einer alten Bornholmer Uhr, das die Uhrzeit zeigt."
+  }
+ },
+ "say": {
+  "showing": [
+   "Zeit für Hygge.",
+   "Jetzt machen wir es gemütlich.",
+   "Bitte schön."
+  ],
+  "lit": [
+   "Ich habe {name} angezündet.",
+   "Bitte schön, ich habe {name} angezündet."
+  ],
+  "blown": [
+   "Puh.",
+   "Jetzt ist sie aus.",
+   "Gute Nacht, kleine Flamme."
+  ],
+  "no_candle": "Gerade brennt keine Kerze.",
+  "list": "Ich kann {list} zeigen.",
+  "and": "und",
+  "off": "In Ordnung, kein Bildschirmschoner.",
+  "on": "Der Bildschirmschoner ist an. Er kommt nach {minutes} stillen Minuten."
+ }
+}

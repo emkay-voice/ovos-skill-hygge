@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-hygge.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-hygge",
+  "package_name": "ovos-skill-hygge",
+  "pip_spec": "ovos-skill-hygge",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Hygge",
+  "description": "Zerbait goxoa pantailan beste ezer gertatzen ez denean: xfishtank-eko arrainak, kandela bat, abenduko kandela, abendualdiko koroa, elurra, euria leihoan, zeru izartsua, iparraldeko argiak, laba edo erloju zahar baten esfera. Alde batera egiten du laguntzaileari hitz egiten diozun bezain laster.",
+  "examples": [
+    "hygge ordua",
+    "piztu kandela bat",
+    "putz egin kandelari",
+    "piztu abendualdiko koroa",
+    "erakutsi akuarioa pantaila-babesle gisa",
+    "zer pantaila-babesle dituzu?",
+    "itzali pantaila-babeslea"
+  ],
+  "tags": [
+    "emkay",
+    "pantaila-babeslea",
+    "hygge",
+    "goxoa",
+    "gabonak"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-hygge/main/icon.png"
+}

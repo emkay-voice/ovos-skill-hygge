@@ -1,0 +1,120 @@
+{
+ "scenes": {
+  "xfishtank": {
+   "name": "xfishtank",
+   "names": [
+    "fisktanken",
+    "det gamla akvariet"
+   ],
+   "text": "Originalfiskarna från xfishtank, det klassiska X11-akvariet från 1988, som simmar över en blå skärm."
+  },
+  "aquarium": {
+   "name": "akvariet",
+   "names": [
+    "akvarium",
+    "guldfiskar",
+    "guldfiskarna",
+    "fiskarna"
+   ],
+   "text": "Guldfiskar som simmar fram och tillbaka bland tång, med bubblor och ljus uppifrån."
+  },
+  "candle": {
+   "name": "stearinljuset",
+   "names": [
+    "stearinljus",
+    "ett ljus",
+    "levande ljus",
+    "ljuset"
+   ],
+   "text": "Ett stearinljus som brinner lugnt på bordet."
+  },
+  "calendar_candle": {
+   "name": "kalenderljuset",
+   "names": [
+    "kalenderljus"
+   ],
+   "text": "Kalenderljuset, nedbrunnet till dagens datum. I december, till och med julafton."
+  },
+  "advent_wreath": {
+   "name": "adventskransen",
+   "names": [
+    "adventskrans",
+    "kransen",
+    "adventsljusen"
+   ],
+   "text": "Fyra ljus i en krans av gran, ett till tänt varje söndag i advent."
+  },
+  "snow": {
+   "name": "snön",
+   "names": [
+    "snö",
+    "snöfall",
+    "den snöiga gatan"
+   ],
+   "text": "Snö som faller över en liten gata på kvällen, ljus i fönstren - och ibland flyger tomten förbi. December till februari."
+  },
+  "rain": {
+   "name": "regnet",
+   "names": [
+    "regn",
+    "regn på rutan"
+   ],
+   "text": "Regn på fönsterrutan, med ljusen utanför suddiga i skymningen."
+  },
+  "night_sky": {
+   "name": "stjärnhimlen",
+   "names": [
+    "stjärnor",
+    "stjärnorna",
+    "natthimlen",
+    "månen"
+   ],
+   "text": "Stjärnorna som långsamt vrider sig, ett stjärnfall ibland, och månen som den står i natt."
+  },
+  "aurora": {
+   "name": "norrskenet",
+   "names": [
+    "norrsken"
+   ],
+   "text": "Gröna och violetta ljusdraperier över en stilla sjö. Oktober till mars."
+  },
+  "lava_lamp": {
+   "name": "lavalampan",
+   "names": [
+    "lavalampa",
+    "lava"
+   ],
+   "text": "Hela skärmen är en lavalampa: varmt vax som stiger, flyter ihop och sjunker igen."
+  },
+  "grandfather_clock": {
+   "name": "bornholmsuret",
+   "names": [
+    "bornholmsur",
+    "det gamla uret",
+    "uret"
+   ],
+   "text": "Den målade urtavlan på ett gammalt bornholmsur, som visar vad klockan är."
+  }
+ },
+ "say": {
+  "showing": [
+   "Mysstund.",
+   "Nu myser vi.",
+   "Varsågod."
+  ],
+  "lit": [
+   "Så - {name} är tänt.",
+   "Jag har tänt {name}."
+  ],
+  "blown": [
+   "Puh.",
+   "Nu är det släckt.",
+   "God natt, lilla låga."
+  ],
+  "no_candle": "Det är inget ljus tänt just nu.",
+  "list": "Jag kan visa {list}.",
+  "and": "och",
+  "off": "Okej, ingen skärmsläckare.",
+  "on": "Skärmsläckaren är på. Den kommer efter {minutes} tysta minuter."
+ }
+}

@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-skill-hygge"
+version = "0.1.0a1"
+description = "Hygge on the screen when nothing else is going on: xfishtank's fish, a candle, the calendar candle, the advent wreath, snow, rain on the window, the night sky, the northern lights, lava, an old clock. Made for Emkay, works on any OpenVoiceOS."
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "emkay-voice"}]
+maintainers = [{name = "Andreas Lorensen"}]
+requires-python = ">=3.10"
+keywords = ["ovos", "openvoiceos", "skill", "voice", "assistant", "screensaver", "hygge", "xfishtank", "candle", "advent", "christmas", "emkay"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: Apache Software License",
+    "Intended Audience :: End Users/Desktop",
+    "Programming Language :: Python :: 3",
+    "Topic :: Desktop Environment :: Screen Savers",
+    "Topic :: Multimedia :: Sound/Audio :: Speech",
+]
+dependencies = [
+    "ovos-workshop>=0.0.15,<10.0.0",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/emkay-voice/ovos-skill-hygge"
+Issues = "https://github.com/emkay-voice/ovos-skill-hygge/issues"
+Emkay = "https://github.com/emkay-voice/emkay"
+Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-hygge/main/icon.png"
+
+[project.entry-points."opm.skill"]
+"ovos-skill-hygge.emkay-voice" = "ovos_skill_hygge:HyggeSkill"
+
+[tool.setuptools]
+packages = ["ovos_skill_hygge"]
+
+[tool.setuptools.package-dir]
+ovos_skill_hygge = ""
+
+[tool.setuptools.package-data]
+ovos_skill_hygge = ["locale/**/*", "scenes/*", "images/*.jpg", "*.json", "*.png", "*.svg"]

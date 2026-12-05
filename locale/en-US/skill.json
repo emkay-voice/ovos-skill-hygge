@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-hygge.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-hygge",
+  "package_name": "ovos-skill-hygge",
+  "pip_spec": "ovos-skill-hygge",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Hygge",
+  "description": "Something cosy on the screen when nothing else is going on: the fish from xfishtank, a candle, the calendar candle, the advent wreath, snow, rain on the window, the night sky, the northern lights, lava or an old clock face. It steps aside the moment you talk to the assistant.",
+  "examples": [
+    "hygge time",
+    "light a candle",
+    "blow out the candle",
+    "light the advent wreath",
+    "show the aquarium as screensaver",
+    "what screensavers do you have?",
+    "turn off the screensaver"
+  ],
+  "tags": [
+    "emkay",
+    "screensaver",
+    "hygge",
+    "cosy",
+    "christmas",
+    "relax"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-hygge/main/icon.png"
+}

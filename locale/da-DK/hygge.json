@@ -1,0 +1,120 @@
+{
+ "scenes": {
+  "xfishtank": {
+   "name": "xfishtank",
+   "names": [
+    "fisketanken",
+    "det gamle akvarium"
+   ],
+   "text": "De originale fisk fra xfishtank, det klassiske X11-akvarium fra 1988, der svømmer hen over en blå skærm."
+  },
+  "aquarium": {
+   "name": "akvariet",
+   "names": [
+    "akvarium",
+    "guldfisk",
+    "guldfiskene",
+    "fiskene"
+   ],
+   "text": "Guldfisk, der svømmer frem og tilbage mellem tang, med bobler og lys oppefra."
+  },
+  "candle": {
+   "name": "stearinlyset",
+   "names": [
+    "stearinlys",
+    "et lys",
+    "levende lys",
+    "lyset"
+   ],
+   "text": "Et stearinlys, der brænder stille på bordet."
+  },
+  "calendar_candle": {
+   "name": "kalenderlyset",
+   "names": [
+    "kalenderlys"
+   ],
+   "text": "Kalenderlyset, brændt ned til dagens dato. I december, til og med juleaften."
+  },
+  "advent_wreath": {
+   "name": "adventskransen",
+   "names": [
+    "adventskrans",
+    "kransen",
+    "adventslysene"
+   ],
+   "text": "Fire lys i en krans af gran, ét mere tændt hver søndag i advent."
+  },
+  "snow": {
+   "name": "sneen",
+   "names": [
+    "sne",
+    "snevejr",
+    "den snedækkede gade"
+   ],
+   "text": "Sne, der falder over en lille gade om aftenen, lys i vinduerne - og en gang imellem flyver julemanden forbi. December til februar."
+  },
+  "rain": {
+   "name": "regnen",
+   "names": [
+    "regn",
+    "regn på ruden"
+   ],
+   "text": "Regn på ruden, med lysene udenfor slørede i tusmørket."
+  },
+  "night_sky": {
+   "name": "stjernehimlen",
+   "names": [
+    "stjerner",
+    "stjernerne",
+    "nattehimlen",
+    "månen"
+   ],
+   "text": "Stjernerne, der langsomt drejer, et stjerneskud en gang imellem, og månen, som den står i nat."
+  },
+  "aurora": {
+   "name": "nordlyset",
+   "names": [
+    "nordlys"
+   ],
+   "text": "Grønne og violette lystæpper over en stille sø. Oktober til marts."
+  },
+  "lava_lamp": {
+   "name": "lavalampen",
+   "names": [
+    "lavalampe",
+    "lava"
+   ],
+   "text": "Hele skærmen er en lavalampe: varm voks, der stiger, smelter sammen og synker igen."
+  },
+  "grandfather_clock": {
+   "name": "bornholmeruret",
+   "names": [
+    "bornholmerur",
+    "det gamle ur",
+    "uret"
+   ],
+   "text": "Den malede urskive på et gammelt bornholmerur, der viser hvad klokken er."
+  }
+ },
+ "say": {
+  "showing": [
+   "Hyggetid.",
+   "Så hygger vi.",
+   "Værsgo."
+  ],
+  "lit": [
+   "Sådan - {name} er tændt.",
+   "Jeg har tændt {name}."
+  ],
+  "blown": [
+   "Pust.",
+   "Så er det slukket.",
+   "Godnat, lille flamme."
+  ],
+  "no_candle": "Der er ikke tændt noget lys lige nu.",
+  "list": "Jeg kan vise {list}.",
+  "and": "og",
+  "off": "Okay, ingen pauseskærm.",
+  "on": "Pauseskærmen er slået til. Den kommer efter {minutes} stille minutter."
+ }
+}

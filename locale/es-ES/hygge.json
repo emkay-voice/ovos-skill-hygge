@@ -1,0 +1,120 @@
+{
+ "scenes": {
+  "xfishtank": {
+   "name": "xfishtank",
+   "names": [
+    "la pecera",
+    "el acuario antiguo"
+   ],
+   "text": "Los peces originales de xfishtank, el clásico acuario de X11 de 1988, nadando sobre una pantalla azul."
+  },
+  "aquarium": {
+   "name": "el acuario",
+   "names": [
+    "acuario",
+    "peces de colores",
+    "los peces de colores",
+    "los peces"
+   ],
+   "text": "Peces de colores que nadan entre las algas, con burbujas y luz desde arriba."
+  },
+  "candle": {
+   "name": "la vela",
+   "names": [
+    "vela",
+    "una vela"
+   ],
+   "text": "Una vela que arde tranquila sobre la mesa."
+  },
+  "calendar_candle": {
+   "name": "la vela de adviento",
+   "names": [
+    "vela de adviento",
+    "vela calendario"
+   ],
+   "text": "La vela calendario, consumida hasta la fecha de hoy. En diciembre, hasta Nochebuena."
+  },
+  "advent_wreath": {
+   "name": "la corona de adviento",
+   "names": [
+    "corona de adviento",
+    "la corona"
+   ],
+   "text": "Cuatro velas en una corona de abeto, una más encendida cada domingo de adviento."
+  },
+  "snow": {
+   "name": "la nieve",
+   "names": [
+    "nieve",
+    "nevada",
+    "la calle nevada"
+   ],
+   "text": "Nieve que cae de noche sobre una callecita, luz en las ventanas - y de vez en cuando pasa volando Papá Noel. De diciembre a febrero."
+  },
+  "rain": {
+   "name": "la lluvia",
+   "names": [
+    "lluvia",
+    "lluvia en la ventana"
+   ],
+   "text": "Lluvia en el cristal, con las luces de fuera borrosas en el anochecer."
+  },
+  "night_sky": {
+   "name": "el cielo estrellado",
+   "names": [
+    "estrellas",
+    "las estrellas",
+    "cielo nocturno",
+    "la luna"
+   ],
+   "text": "Las estrellas girando despacio, una estrella fugaz de vez en cuando, y la luna tal como está esta noche."
+  },
+  "aurora": {
+   "name": "la aurora boreal",
+   "names": [
+    "aurora boreal",
+    "auroras boreales"
+   ],
+   "text": "Cortinas de luz verdes y violetas sobre un lago en calma. De octubre a marzo."
+  },
+  "lava_lamp": {
+   "name": "la lámpara de lava",
+   "names": [
+    "lámpara de lava",
+    "lava"
+   ],
+   "text": "Toda la pantalla es una lámpara de lava: cera caliente que sube, se une y vuelve a bajar."
+  },
+  "grandfather_clock": {
+   "name": "el reloj antiguo",
+   "names": [
+    "reloj antiguo",
+    "el reloj",
+    "reloj de pie",
+    "reloj de bornholm"
+   ],
+   "text": "La esfera pintada de un viejo reloj de Bornholm, que da la hora."
+  }
+ },
+ "say": {
+  "showing": [
+   "Hora de hygge.",
+   "Vamos a ponernos cómodos.",
+   "Aquí tienes."
+  ],
+  "lit": [
+   "Listo, he encendido {name}.",
+   "He encendido {name}."
+  ],
+  "blown": [
+   "Fuuu.",
+   "Ya está apagada.",
+   "Buenas noches, llamita."
+  ],
+  "no_candle": "Ahora mismo no hay ninguna vela encendida.",
+  "list": "Puedo mostrar {list}.",
+  "and": "y",
+  "off": "De acuerdo, sin salvapantallas.",
+  "on": "El salvapantallas está activado. Aparece tras {minutes} minutos de calma."
+ }
+}

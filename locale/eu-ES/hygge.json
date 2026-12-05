@@ -1,0 +1,117 @@
+{
+ "scenes": {
+  "xfishtank": {
+   "name": "xfishtank",
+   "names": [
+    "arrain-ontzia",
+    "akuario zaharra"
+   ],
+   "text": "xfishtank-eko jatorrizko arrainak, 1988ko X11 akuario klasikoa, pantaila urdin batean igerian."
+  },
+  "aquarium": {
+   "name": "akuarioa",
+   "names": [
+    "akuario",
+    "urre-arrainak",
+    "arrainak"
+   ],
+   "text": "Urre-arrainak algen artean hara eta hona igerian, burbuilekin eta goiko argiarekin."
+  },
+  "candle": {
+   "name": "kandela",
+   "names": [
+    "kandela bat",
+    "argizaria"
+   ],
+   "text": "Kandela bat, mahai gainean lasai erretzen."
+  },
+  "calendar_candle": {
+   "name": "abenduko kandela",
+   "names": [
+    "egutegi-kandela",
+    "abendualdiko kandela"
+   ],
+   "text": "Egutegi-kandela, gaurko datara arte erreta. Abenduan, Gabon gauera arte."
+  },
+  "advent_wreath": {
+   "name": "abendualdiko koroa",
+   "names": [
+    "koroa",
+    "abendualdiko kandelak"
+   ],
+   "text": "Lau kandela izei-koroa batean, abendualdiko igande bakoitzean bat gehiago piztuta."
+  },
+  "snow": {
+   "name": "elurra",
+   "names": [
+    "elur",
+    "elurtea",
+    "kale elurtua"
+   ],
+   "text": "Elurra gauez kale txiki baten gainera erortzen, argia leihoetan - eta noizean behin Olentzero hegan pasatzen da. Abendutik otsailera."
+  },
+  "rain": {
+   "name": "euria",
+   "names": [
+    "euri",
+    "euria leihoan"
+   ],
+   "text": "Euria kristalean, kanpoko argiak lausotuta ilunabarrean."
+  },
+  "night_sky": {
+   "name": "zeru izartsua",
+   "names": [
+    "izarrak",
+    "gaueko zerua",
+    "ilargia"
+   ],
+   "text": "Izarrak poliki biraka, noizean behin izar iheskor bat, eta ilargia gaur gauean dagoen bezala."
+  },
+  "aurora": {
+   "name": "iparraldeko argiak",
+   "names": [
+    "iparraldeko argia",
+    "aurora"
+   ],
+   "text": "Argi-errezel berde eta moreak aintzira lasai baten gainean. Urritik martxora."
+  },
+  "lava_lamp": {
+   "name": "laba-lanpara",
+   "names": [
+    "laba",
+    "laba lanpara"
+   ],
+   "text": "Pantaila osoa laba-lanpara bat da: argizari beroa gora, bat egin eta berriro behera."
+  },
+  "grandfather_clock": {
+   "name": "erloju zaharra",
+   "names": [
+    "erlojua",
+    "zutoin-erlojua",
+    "bornholmeko erlojua"
+   ],
+   "text": "Bornholmeko erloju zahar baten esfera margotua, ordua erakusten."
+  }
+ },
+ "say": {
+  "showing": [
+   "Hygge ordua.",
+   "Goxo egongo gara.",
+   "Hemen duzu."
+  ],
+  "lit": [
+   "Eginda, {name} piztu dut.",
+   "{name} piztu dut."
+  ],
+  "blown": [
+   "Puf.",
+   "Itzalita dago.",
+   "Gabon, sugartxo."
+  ],
+  "no_candle": "Orain ez dago kandelarik piztuta.",
+  "list": "Hauek erakuts ditzaket: {list}.",
+  "and": "eta",
+  "off": "Ados, pantaila-babeslerik ez.",
+  "on": "Pantaila-babeslea piztuta dago. {minutes} minutu lasairen ondoren agertzen da."
+ }
+}

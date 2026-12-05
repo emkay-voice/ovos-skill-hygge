@@ -1,0 +1,120 @@
+{
+ "scenes": {
+  "xfishtank": {
+   "name": "xfishtank",
+   "names": [
+    "o tanque dos peixes",
+    "o aquário antigo"
+   ],
+   "text": "Os peixes originais do xfishtank, o clássico aquário do X11 de 1988, nadando sobre uma tela azul."
+  },
+  "aquarium": {
+   "name": "o aquário",
+   "names": [
+    "aquário",
+    "peixinhos dourados",
+    "os peixinhos dourados",
+    "os peixes"
+   ],
+   "text": "Peixinhos dourados nadando entre as algas, com bolhas e luz vinda de cima."
+  },
+  "candle": {
+   "name": "a vela",
+   "names": [
+    "vela",
+    "uma vela"
+   ],
+   "text": "Uma vela queimando tranquila na mesa."
+  },
+  "calendar_candle": {
+   "name": "a vela do Advento",
+   "names": [
+    "vela do advento",
+    "vela calendário"
+   ],
+   "text": "A vela calendário, gasta até a data de hoje. Em dezembro, até a véspera de Natal."
+  },
+  "advent_wreath": {
+   "name": "a coroa do Advento",
+   "names": [
+    "coroa do advento",
+    "a coroa"
+   ],
+   "text": "Quatro velas numa coroa de abeto, mais uma acesa em cada domingo do Advento."
+  },
+  "snow": {
+   "name": "a neve",
+   "names": [
+    "neve",
+    "nevasca",
+    "a rua com neve"
+   ],
+   "text": "Neve caindo à noite numa ruazinha, luz nas janelas - e de vez em quando o Papai Noel passa voando. De dezembro a fevereiro."
+  },
+  "rain": {
+   "name": "a chuva",
+   "names": [
+    "chuva",
+    "chuva na janela"
+   ],
+   "text": "Chuva no vidro, com as luzes lá fora desfocadas ao anoitecer."
+  },
+  "night_sky": {
+   "name": "o céu estrelado",
+   "names": [
+    "estrelas",
+    "as estrelas",
+    "céu noturno",
+    "a lua"
+   ],
+   "text": "As estrelas girando devagar, uma estrela cadente de vez em quando, e a lua do jeito que está esta noite."
+  },
+  "aurora": {
+   "name": "a aurora boreal",
+   "names": [
+    "aurora boreal",
+    "auroras boreais"
+   ],
+   "text": "Cortinas de luz verdes e violetas sobre um lago calmo. De outubro a março."
+  },
+  "lava_lamp": {
+   "name": "a lâmpada de lava",
+   "names": [
+    "lâmpada de lava",
+    "lava"
+   ],
+   "text": "A tela inteira é uma lâmpada de lava: cera quente que sobe, se junta e volta a descer."
+  },
+  "grandfather_clock": {
+   "name": "o relógio antigo",
+   "names": [
+    "relógio antigo",
+    "o relógio",
+    "relógio de pé",
+    "relógio de bornholm"
+   ],
+   "text": "O mostrador pintado de um velho relógio de Bornholm, mostrando as horas."
+  }
+ },
+ "say": {
+  "showing": [
+   "Hora do hygge.",
+   "Vamos ficar confortáveis.",
+   "Aqui está."
+  ],
+  "lit": [
+   "Pronto, acendi {name}.",
+   "Acendi {name}."
+  ],
+  "blown": [
+   "Fuuu.",
+   "Pronto, apagada.",
+   "Boa noite, chamazinha."
+  ],
+  "no_candle": "Neste momento não há nenhuma vela acesa.",
+  "list": "Posso mostrar {list}.",
+  "and": "e",
+  "off": "Tudo bem, sem protetor de tela.",
+  "on": "O protetor de tela está ligado. Aparece depois de {minutes} minutos de calma."
+ }
+}

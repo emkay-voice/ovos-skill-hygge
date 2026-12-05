@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-hygge.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-hygge",
+  "package_name": "ovos-skill-hygge",
+  "pip_spec": "ovos-skill-hygge",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Hygge",
+  "description": "Iets gezelligs op het scherm als er verder niets gebeurt: de vissen uit xfishtank, een kaars, de kalenderkaars, de adventskrans, sneeuw, regen op het raam, de sterrenhemel, noorderlicht, lava of een oude wijzerplaat. Het gaat opzij zodra je tegen de assistent praat.",
+  "examples": [
+    "tijd voor hygge",
+    "steek een kaars aan",
+    "blaas de kaars uit",
+    "steek de adventskrans aan",
+    "toon het aquarium als schermbeveiliging",
+    "welke schermbeveiligingen heb je?",
+    "zet de schermbeveiliging uit"
+  ],
+  "tags": [
+    "emkay",
+    "schermbeveiliging",
+    "hygge",
+    "gezellig",
+    "kerst"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-hygge/main/icon.png"
+}

@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-hygge.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-hygge",
+  "package_name": "ovos-skill-hygge",
+  "pip_spec": "ovos-skill-hygge",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Hygge",
+  "description": "Etwas Gemütliches auf dem Bildschirm, wenn sonst nichts passiert: die Fische aus xfishtank, eine Kerze, die Kalenderkerze, der Adventskranz, Schnee, Regen am Fenster, der Sternenhimmel, Polarlicht, Lava oder ein altes Zifferblatt. Es tritt zur Seite, sobald du mit dem Assistenten sprichst.",
+  "examples": [
+    "Zeit für Hygge",
+    "zünde eine Kerze an",
+    "blas die Kerze aus",
+    "zünde den Adventskranz an",
+    "zeig das Aquarium als Bildschirmschoner",
+    "welche Bildschirmschoner hast du?",
+    "schalte den Bildschirmschoner aus"
+  ],
+  "tags": [
+    "emkay",
+    "Bildschirmschoner",
+    "Hygge",
+    "gemütlich",
+    "Weihnachten"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-hygge/main/icon.png"
+}

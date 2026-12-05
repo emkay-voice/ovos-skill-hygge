@@ -1,0 +1,120 @@
+{
+ "scenes": {
+  "xfishtank": {
+   "name": "xfishtank",
+   "names": [
+    "de vissenkom",
+    "het oude aquarium"
+   ],
+   "text": "De originele vissen uit xfishtank, het klassieke X11-aquarium uit 1988, die over een blauw scherm zwemmen."
+  },
+  "aquarium": {
+   "name": "het aquarium",
+   "names": [
+    "aquarium",
+    "goudvissen",
+    "de goudvissen",
+    "de vissen"
+   ],
+   "text": "Goudvissen die heen en weer zwemmen tussen het zeewier, met belletjes en licht van boven."
+  },
+  "candle": {
+   "name": "de kaars",
+   "names": [
+    "kaars",
+    "een kaars",
+    "kaarslicht"
+   ],
+   "text": "Een kaars die rustig brandt op tafel."
+  },
+  "calendar_candle": {
+   "name": "de kalenderkaars",
+   "names": [
+    "kalenderkaars",
+    "adventskaars"
+   ],
+   "text": "De kalenderkaars, opgebrand tot de datum van vandaag. In december, tot en met kerstavond."
+  },
+  "advent_wreath": {
+   "name": "de adventskrans",
+   "names": [
+    "adventskrans",
+    "de krans"
+   ],
+   "text": "Vier kaarsen in een krans van dennengroen, elke zondag van de advent eentje meer aan."
+  },
+  "snow": {
+   "name": "de sneeuw",
+   "names": [
+    "sneeuw",
+    "sneeuwval",
+    "de besneeuwde straat"
+   ],
+   "text": "Sneeuw die 's avonds op een straatje valt, licht in de ramen - en af en toe vliegt de kerstman voorbij. December tot februari."
+  },
+  "rain": {
+   "name": "de regen",
+   "names": [
+    "regen",
+    "regen op het raam"
+   ],
+   "text": "Regen op de ruit, de lichten buiten vaag in de schemering."
+  },
+  "night_sky": {
+   "name": "de sterrenhemel",
+   "names": [
+    "sterren",
+    "de sterren",
+    "nachthemel",
+    "de maan"
+   ],
+   "text": "De sterren die langzaam draaien, af en toe een vallende ster, en de maan zoals die vannacht staat."
+  },
+  "aurora": {
+   "name": "het noorderlicht",
+   "names": [
+    "noorderlicht"
+   ],
+   "text": "Groene en paarse lichtgordijnen boven een stil meer. Oktober tot maart."
+  },
+  "lava_lamp": {
+   "name": "de lavalamp",
+   "names": [
+    "lavalamp",
+    "lava"
+   ],
+   "text": "Het hele scherm is een lavalamp: warme was die opstijgt, samenvloeit en weer zakt."
+  },
+  "grandfather_clock": {
+   "name": "de oude klok",
+   "names": [
+    "oude klok",
+    "de klok",
+    "staande klok",
+    "bornholmklok"
+   ],
+   "text": "De beschilderde wijzerplaat van een oude Bornholmse klok, die de tijd aangeeft."
+  }
+ },
+ "say": {
+  "showing": [
+   "Tijd voor hygge.",
+   "We maken het gezellig.",
+   "Alsjeblieft."
+  ],
+  "lit": [
+   "Zo - {name} brandt.",
+   "Ik heb {name} aangestoken."
+  ],
+  "blown": [
+   "Pfoe.",
+   "Nu is hij uit.",
+   "Welterusten, vlammetje."
+  ],
+  "no_candle": "Er brandt nu geen kaars.",
+  "list": "Ik kan {list} tonen.",
+  "and": "en",
+  "off": "Goed, geen schermbeveiliging.",
+  "on": "De schermbeveiliging staat aan. Hij komt na {minutes} stille minuten."
+ }
+}

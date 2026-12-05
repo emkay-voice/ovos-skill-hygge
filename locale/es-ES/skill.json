@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-hygge.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-hygge",
+  "package_name": "ovos-skill-hygge",
+  "pip_spec": "ovos-skill-hygge",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Hygge",
+  "description": "Algo acogedor en la pantalla cuando no pasa nada más: los peces de xfishtank, una vela, la vela de adviento, la corona de adviento, nieve, lluvia en la ventana, el cielo estrellado, auroras boreales, lava o una vieja esfera de reloj. Se aparta en cuanto hablas con el asistente.",
+  "examples": [
+    "hora de hygge",
+    "enciende una vela",
+    "apaga la vela soplando",
+    "enciende la corona de adviento",
+    "muestra el acuario como salvapantallas",
+    "¿qué salvapantallas tienes?",
+    "desactiva el salvapantallas"
+  ],
+  "tags": [
+    "emkay",
+    "salvapantallas",
+    "hygge",
+    "acogedor",
+    "navidad"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-hygge/main/icon.png"
+}

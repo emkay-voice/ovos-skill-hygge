@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; height: 100%; background: #000; overflow: hidden; cursor: none; }
+  canvas { display: block; width: 100%; height: 100%; }
+  #fade { position: fixed; inset: 0; background: #000; opacity: 1; transition: opacity 1.5s ease; pointer-events: none; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="fade"></div>
+<script>
+// ovos-skill-hygge: the scenes are drawn here, in the screen's own browser,
+// so nothing goes over the bus while they run. The skill fills in PARAMS:
+//   scenes   the scenes to show, in turn
+//   change   seconds before the next one (0: stay)
+//   advent   advent candles to light (1-4), day (1-24) for the calendar candle
+//   blown    the candle is blown out: smoke, then dark
+//   christmas  before Christmas (Father Christmas flies by in the snow)
+"use strict";
+const PARAMS = /*PARAMS*/{"scenes": ["candle"], "change": 0, "advent": 4, "day": 1, "blown": false, "christmas": true}/*END*/;
+const SCENES = {};
+
+// ---- shared helpers ---------------------------------------------------------
+
+const H = {
+  rnd: (a, b) => a + Math.random() * (b - a),
+  clamp: (v, a, b) => Math.max(a, Math.min(b, v)),
+  // smooth "noise": a few sines with odd periods, between -1 and 1
+  wobble(t, seed) {
+    return (Math.sin(t * 1.7 + seed) * 0.5 + Math.sin(t * 2.9 + seed * 1.3) * 0.3
+            + Math.sin(t * 5.3 + seed * 2.1) * 0.2);
+  },
+  // a candle flame with its tip at (x, y - h), its foot at (x, y)
+  flame(ctx, x, y, h, t, seed) {
+    const flick = 1 + 0.08 * H.wobble(t * 2.2, seed) + (Math.random() < 0.02 ? H.rnd(-0.12, 0.05) : 0);
+    const hh = h * flick, w = h * 0.32, lean = H.wobble(t * 0.9, seed + 4) * h * 0.08;
+    const g = ctx.createRadialGradient(x, y - hh * 0.3, 1, x, y - hh * 0.4, hh * 0.8);
+    g.addColorStop(0, "rgba(255,255,235,1)");
+    g.addColorStop(0.35, "rgba(255,214,120,0.95)");
+    g.addColorStop(0.7, "rgba(255,140,40,0.75)");
+    g.addColorStop(1, "rgba(200,60,10,0)");
+    ctx.fillStyle = g;
+    ctx.beginPath();
+    ctx.moveTo(x, y);
+    ctx.bezierCurveTo(x - w, y - hh * 0.15, x - w * 0.7 + lean, y - hh * 0.65, x + lean * 1.6, y - hh);
+    ctx.bezierCurveTo(x + w * 0.7 + lean, y - hh * 0.65, x + w, y - hh * 0.15, x, y);
+    ctx.fill();
+    // the blue foot of the flame
+    ctx.fillStyle = "rgba(80,120,255,0.35)";
+    ctx.beginPath();
+    ctx.ellipse(x, y - h * 0.05, w * 0.35, h * 0.1, 0, 0, Math.PI * 2);
+    ctx.fill();
+    return flick;
+  },
+  // warm light around a flame
+  glow(ctx, x, y, r, strength) {
+    const g = ctx.createRadialGradient(x, y, 0, x, y, r);
+    g.addColorStop(0, `rgba(255,190,100,${0.35 * strength})`);
+    g.addColorStop(0.4, `rgba(255,150,60,${0.12 * strength})`);
+    g.addColorStop(1, "rgba(255,120,40,0)");
+    ctx.fillStyle = g;
+    ctx.fillRect(x - r, y - r, r * 2, r * 2);
+  },
+  // the wick: a dark curl, glowing at the tip while it burns
+  wick(ctx, x, y, h, lit) {
+    ctx.strokeStyle = "#2a1d14";
+    ctx.lineWidth = Math.max(1.5, h * 0.12);
+    ctx.lineCap = "round";
+    ctx.beginPath();
+    ctx.moveTo(x, y);
+    ctx.quadraticCurveTo(x + h * 0.15, y - h * 0.6, x + h * 0.05, y - h);
+    ctx.stroke();
+    if (lit) {
+      ctx.fillStyle = "rgba(255,90,30,0.9)";
+      ctx.beginPath();
+      ctx.arc(x + h * 0.05, y - h, ctx.lineWidth * 0.6, 0, Math.PI * 2);
+      ctx.fill();
+    }
+  },
+  // smoke from a blown-out candle: wisps that curl up and fade
+  smoke(ctx, x, y, age, scale) {
+    if (age > 9) return;
+    for (let i = 0; i < 48; i++) {
+      const k = i / 48, rise = (age * 0.9 - k * 1.6);
+      if (rise < 0) continue;
+      const yy = y - rise * 120 * scale;
+      const xx = x + Math.sin(rise * 2.4 + i) * 18 * scale * rise;
+      const a = Math.max(0, 0.14 * (1 - rise / 4) * (1 - age / 9));
+      ctx.fillStyle = `rgba(200,200,205,${a})`;
+      ctx.beginPath();
+      ctx.arc(xx, yy, (2 + rise * 4) * scale, 0, Math.PI * 2);
+      ctx.fill();
+    }
+  },
+  // a soft vertical gradient over the whole screen
+  sky(ctx, w, h, stops) {
+    const g = ctx.createLinearGradient(0, 0, 0, h);
+    stops.forEach(([at, colour]) => g.addColorStop(at, colour));
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 0, w, h);
+  },
+};
+
+// ---- the scenes (scenes/<name>.js, put in here by the skill) -------------------
+
+/*SCENES*/
+
+// ---- the runner ---------------------------------------------------------------
+//
+// A scene is SCENES[name] = (opts) => ({ draw(ctx, w, h, t, dt), background? }).
+// The runner keeps the canvas sharp, draws at most 30 times a second, moves
+// the whole picture a few pixels now and then (so no part of the screen burns
+// in) and fades from one scene to the next.
+
+(function run() {
+  const canvas = document.getElementById("c"), fade = document.getElementById("fade");
+  const ctx = canvas.getContext("2d");
+  const names = PARAMS.scenes.filter(n => SCENES[n]);
+  if (!names.length) return;
+  let index = 0, scene = SCENES[names[0]](PARAMS), started = performance.now(), last = started;
+  let w = 0, h = 0;
+
+  function resize() {
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    w = window.innerWidth; h = window.innerHeight;
+    canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+  window.addEventListener("resize", resize);
+  resize();
+
+  function next() {
+    fade.style.opacity = 1;
+    setTimeout(() => {
+      index = (index + 1) % names.length;
+      scene = SCENES[names[index]](PARAMS);
+      started = performance.now();
+      fade.style.opacity = 0;
+    }, 1600);
+  }
+  if (PARAMS.change > 0 && names.length > 1) setInterval(next, PARAMS.change * 1000);
+
+  function frame(now) {
+    requestAnimationFrame(frame);
+    if (now - last < 32) return;
+    const dt = Math.min(0.1, (now - last) / 1000);
+    last = now;
+    const t = (now - started) / 1000;
+    // burn-in: a slow drift of up to 6 px, the picture a little larger than
+    // the screen so the drift never shows an edge
+    const dx = Math.sin(now / 97000) * 6, dy = Math.cos(now / 131000) * 6;
+    // (a scene with one plain background colour says so, and is moved
+    // without scaling: pixel art stays sharp)
+    const k = scene.background ? 1 : 1 + 16 / Math.min(w, h);
+    ctx.fillStyle = scene.background || "#000";
+    ctx.fillRect(0, 0, w, h);
+    ctx.save();
+    ctx.translate(w / 2 + Math.round(dx), h / 2 + Math.round(dy));
+    ctx.scale(k, k);
+    ctx.translate(-w / 2, -h / 2);
+    scene.draw(ctx, w, h, t, dt);
+    ctx.restore();
+  }
+  requestAnimationFrame(frame);
+  requestAnimationFrame(() => { fade.style.opacity = 0; });
+})();
+</script>
+</body>
+</html>
