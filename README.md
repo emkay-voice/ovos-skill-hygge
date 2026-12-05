@@ -1,8 +1,5 @@
 # <img src='icon.png' card_color='#7A3E48' width='50' height='50' style='vertical-align:bottom'/> Hygge
 
-> **Concept** – an idea being tried out: built, but not yet used day to day.
-> It may change a lot, or be dropped. Not in the Emkay store yet.
-
 **Something cosy on the screen when nothing else is going on.** After a few quiet minutes the screen
 shows a scene – the fish from xfishtank, a candle, the calendar candle, the advent wreath, snow,
 rain on the window, the night sky, the northern lights, lava or an old clock face – and the moment

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-hygge"
-version = "0.1.0a1"
+version = "0.1.0a2"
 description = "Hygge on the screen when nothing else is going on: xfishtank's fish, a candle, the calendar candle, the advent wreath, snow, rain on the window, the night sky, the northern lights, lava, an old clock. Made for Emkay, works on any OpenVoiceOS."
 readme = "README.md"
 license = {text = "Apache-2.0"}
