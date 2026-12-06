@@ -280,6 +280,10 @@ class HyggeSkill(OVOSSkill):
         word = self._texts()["say"]["and"]
         return names[0] if len(names) == 1 else ", ".join(names[:-1]) + f" {word} " + names[-1]
 
+    def can_stop(self, message=None) -> bool:
+        """ovos-workshop 8 asks before it stops a skill: only while a scene is shown."""
+        return self._shown is not None
+
     def stop(self):
         if self._shown is not None:
             self._hide()
