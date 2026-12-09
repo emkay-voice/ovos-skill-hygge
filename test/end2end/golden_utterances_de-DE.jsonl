@@ -1,0 +1,18 @@
+{"utterance": "blas die Kerze aus", "lang": "de-DE", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "blow.intent", "machine_generated": true}
+{"utterance": "blas die Kerzen aus", "lang": "de-DE", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "blow.intent", "machine_generated": true}
+{"utterance": "puste die Kerze aus", "lang": "de-DE", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "blow.intent", "machine_generated": true}
+{"utterance": "zünde eine Kerze an", "lang": "de-DE", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "candle.intent", "machine_generated": true}
+{"utterance": "zünde eine Kerze für mich an", "lang": "de-DE", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "candle.intent", "machine_generated": true}
+{"utterance": "zünde eine Kerze für uns an", "lang": "de-DE", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "candle.intent", "machine_generated": true}
+{"utterance": "welche Bildschirmschoner hast du", "lang": "de-DE", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "was kannst du als Bildschirmschoner zeigen", "lang": "de-DE", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "welche Bildschirmschoner gibt es", "lang": "de-DE", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "schalte den Bildschirmschoner aus", "lang": "de-DE", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "kein Bildschirmschoner", "lang": "de-DE", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "deaktiviere den Bildschirmschoner", "lang": "de-DE", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "schalte den Bildschirmschoner ein", "lang": "de-DE", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "aktiviere den Bildschirmschoner", "lang": "de-DE", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "ich möchte einen Bildschirmschoner", "lang": "de-DE", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "Zeit für Hygge", "lang": "de-DE", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "show.intent", "machine_generated": true}
+{"utterance": "lass es uns gemütlich machen", "lang": "de-DE", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "show.intent", "machine_generated": true}
+{"utterance": "zeig den Bildschirmschoner", "lang": "de-DE", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "show.intent", "machine_generated": true}

@@ -1,0 +1,18 @@
+{"utterance": "souffle la bougie", "lang": "fr-FR", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "blow.intent", "machine_generated": true}
+{"utterance": "souffle les bougies", "lang": "fr-FR", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "blow.intent", "machine_generated": true}
+{"utterance": "souffle la bougie calendrier", "lang": "fr-FR", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "blow.intent", "machine_generated": true}
+{"utterance": "allume une bougie", "lang": "fr-FR", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "candle.intent", "machine_generated": true}
+{"utterance": "allume une bougie pour moi", "lang": "fr-FR", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "candle.intent", "machine_generated": true}
+{"utterance": "allume une bougie pour nous", "lang": "fr-FR", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "candle.intent", "machine_generated": true}
+{"utterance": "quels économiseurs d'écran as-tu", "lang": "fr-FR", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "que peux-tu montrer comme économiseur d'écran", "lang": "fr-FR", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "quels économiseurs d'écran y a-t-il", "lang": "fr-FR", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "désactive l'économiseur d'écran", "lang": "fr-FR", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "éteins l'économiseur d'écran", "lang": "fr-FR", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "pas d'économiseur d'écran", "lang": "fr-FR", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "active l'économiseur d'écran", "lang": "fr-FR", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "allume l'économiseur d'écran", "lang": "fr-FR", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "je veux un économiseur d'écran", "lang": "fr-FR", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "c'est l'heure du hygge", "lang": "fr-FR", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "show.intent", "machine_generated": true}
+{"utterance": "un moment douillet", "lang": "fr-FR", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "show.intent", "machine_generated": true}
+{"utterance": "montre l'économiseur d'écran", "lang": "fr-FR", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "show.intent", "machine_generated": true}

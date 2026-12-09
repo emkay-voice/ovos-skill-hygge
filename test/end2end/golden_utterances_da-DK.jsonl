@@ -1,0 +1,18 @@
+{"utterance": "pust lyset ud", "lang": "da-DK", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "blow.intent", "machine_generated": true}
+{"utterance": "pust lysene ud", "lang": "da-DK", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "blow.intent", "machine_generated": true}
+{"utterance": "pust stearinlyset ud", "lang": "da-DK", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "blow.intent", "machine_generated": true}
+{"utterance": "tænd et lys", "lang": "da-DK", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "candle.intent", "machine_generated": true}
+{"utterance": "tænd et stearinlys", "lang": "da-DK", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "candle.intent", "machine_generated": true}
+{"utterance": "tænd et levende lys", "lang": "da-DK", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "candle.intent", "machine_generated": true}
+{"utterance": "hvilke pauseskærme har du", "lang": "da-DK", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "hvad kan du vise som pauseskærm", "lang": "da-DK", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "hvilke pauseskærme findes der", "lang": "da-DK", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "slå pauseskærmen fra", "lang": "da-DK", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "sluk pauseskærmen", "lang": "da-DK", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "ingen pauseskærm", "lang": "da-DK", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "slå pauseskærmen til", "lang": "da-DK", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "tænd pauseskærmen", "lang": "da-DK", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "jeg vil gerne have pauseskærm", "lang": "da-DK", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "hyggetid", "lang": "da-DK", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "show.intent", "machine_generated": true}
+{"utterance": "lad os hygge", "lang": "da-DK", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "show.intent", "machine_generated": true}
+{"utterance": "vis pauseskærmen", "lang": "da-DK", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "show.intent", "machine_generated": true}

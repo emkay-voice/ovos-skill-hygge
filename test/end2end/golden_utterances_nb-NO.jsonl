@@ -1,0 +1,18 @@
+{"utterance": "blås ut lyset", "lang": "nb-NO", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "blow.intent", "machine_generated": true}
+{"utterance": "blås ut lysene", "lang": "nb-NO", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "blow.intent", "machine_generated": true}
+{"utterance": "blås ut stearinlyset", "lang": "nb-NO", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "blow.intent", "machine_generated": true}
+{"utterance": "tenn et lys", "lang": "nb-NO", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "candle.intent", "machine_generated": true}
+{"utterance": "tenn et stearinlys", "lang": "nb-NO", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "candle.intent", "machine_generated": true}
+{"utterance": "tenn et levende lys", "lang": "nb-NO", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "candle.intent", "machine_generated": true}
+{"utterance": "hvilke skjermsparere har du", "lang": "nb-NO", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "hva kan du vise som skjermsparer", "lang": "nb-NO", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "hvilke skjermsparere finnes det", "lang": "nb-NO", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "slå av skjermspareren", "lang": "nb-NO", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "ingen skjermsparer", "lang": "nb-NO", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "skru av skjermspareren", "lang": "nb-NO", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "slå på skjermspareren", "lang": "nb-NO", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "skru på skjermspareren", "lang": "nb-NO", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "jeg vil ha skjermsparer", "lang": "nb-NO", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "kosetid", "lang": "nb-NO", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "show.intent", "machine_generated": true}
+{"utterance": "nå koser vi oss", "lang": "nb-NO", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "show.intent", "machine_generated": true}
+{"utterance": "vis skjermspareren", "lang": "nb-NO", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "show.intent", "machine_generated": true}

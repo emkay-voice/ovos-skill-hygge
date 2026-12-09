@@ -1,0 +1,18 @@
+{"utterance": "apaga la vela soplando", "lang": "es-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "blow.intent", "machine_generated": true}
+{"utterance": "sopla la vela", "lang": "es-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "blow.intent", "machine_generated": true}
+{"utterance": "sopla las velas", "lang": "es-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "blow.intent", "machine_generated": true}
+{"utterance": "enciende una vela", "lang": "es-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "candle.intent", "machine_generated": true}
+{"utterance": "enciende una vela para mí", "lang": "es-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "candle.intent", "machine_generated": true}
+{"utterance": "enciende una vela para nosotros", "lang": "es-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "candle.intent", "machine_generated": true}
+{"utterance": "qué salvapantallas tienes", "lang": "es-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "qué puedes mostrar como salvapantallas", "lang": "es-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "qué salvapantallas hay", "lang": "es-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "desactiva el salvapantallas", "lang": "es-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "apaga el salvapantallas", "lang": "es-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "sin salvapantallas", "lang": "es-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "activa el salvapantallas", "lang": "es-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "enciende el salvapantallas", "lang": "es-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "quiero un salvapantallas", "lang": "es-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "hora de hygge", "lang": "es-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "show.intent", "machine_generated": true}
+{"utterance": "vamos a ponernos cómodos", "lang": "es-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "show.intent", "machine_generated": true}
+{"utterance": "muestra el salvapantallas", "lang": "es-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "show.intent", "machine_generated": true}

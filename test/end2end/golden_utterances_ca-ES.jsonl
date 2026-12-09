@@ -1,0 +1,18 @@
+{"utterance": "bufa l'espelma", "lang": "ca-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "blow.intent", "machine_generated": true}
+{"utterance": "bufa les espelmes", "lang": "ca-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "blow.intent", "machine_generated": true}
+{"utterance": "bufa l'espelma d'advent", "lang": "ca-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "blow.intent", "machine_generated": true}
+{"utterance": "encén una espelma", "lang": "ca-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "candle.intent", "machine_generated": true}
+{"utterance": "encén una espelma per a mi", "lang": "ca-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "candle.intent", "machine_generated": true}
+{"utterance": "encén una espelma per a nosaltres", "lang": "ca-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "candle.intent", "machine_generated": true}
+{"utterance": "quins estalvis de pantalla tens", "lang": "ca-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "què pots mostrar com a estalvi de pantalla", "lang": "ca-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "quins estalvis de pantalla hi ha", "lang": "ca-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "desactiva l'estalvi de pantalla", "lang": "ca-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "apaga l'estalvi de pantalla", "lang": "ca-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "sense estalvi de pantalla", "lang": "ca-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "activa l'estalvi de pantalla", "lang": "ca-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "encén l'estalvi de pantalla", "lang": "ca-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "vull un estalvi de pantalla", "lang": "ca-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "hora de hygge", "lang": "ca-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "show.intent", "machine_generated": true}
+{"utterance": "posem-nos còmodes", "lang": "ca-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "show.intent", "machine_generated": true}
+{"utterance": "mostra l'estalvi de pantalla", "lang": "ca-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "show.intent", "machine_generated": true}

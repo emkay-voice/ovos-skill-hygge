@@ -1,0 +1,18 @@
+{"utterance": "putz egin kandelari", "lang": "eu-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "blow.intent", "machine_generated": true}
+{"utterance": "putz egin kandelei", "lang": "eu-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "blow.intent", "machine_generated": true}
+{"utterance": "putz egin abenduko kandelari", "lang": "eu-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "blow.intent", "machine_generated": true}
+{"utterance": "piztu kandela bat", "lang": "eu-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "candle.intent", "machine_generated": true}
+{"utterance": "piztu kandela bat niretzat", "lang": "eu-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "candle.intent", "machine_generated": true}
+{"utterance": "piztu kandela bat guretzat", "lang": "eu-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "candle.intent", "machine_generated": true}
+{"utterance": "zer pantaila-babesle dituzu", "lang": "eu-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "zer erakuts dezakezu pantaila-babesle gisa", "lang": "eu-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "zer pantaila-babesle daude", "lang": "eu-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "itzali pantaila-babeslea", "lang": "eu-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "desgaitu pantaila-babeslea", "lang": "eu-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "pantaila-babeslerik ez", "lang": "eu-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "piztu pantaila-babeslea", "lang": "eu-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "gaitu pantaila-babeslea", "lang": "eu-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "pantaila-babesle bat nahi dut", "lang": "eu-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "hygge ordua", "lang": "eu-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "show.intent", "machine_generated": true}
+{"utterance": "goxo egon gaitezen", "lang": "eu-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "show.intent", "machine_generated": true}
+{"utterance": "erakutsi pantaila-babeslea", "lang": "eu-ES", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "show.intent", "machine_generated": true}

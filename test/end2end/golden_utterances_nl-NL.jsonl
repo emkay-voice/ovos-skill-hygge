@@ -1,0 +1,18 @@
+{"utterance": "blaas de kaars uit", "lang": "nl-NL", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "blow.intent", "machine_generated": true}
+{"utterance": "blaas de kaarsen uit", "lang": "nl-NL", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "blow.intent", "machine_generated": true}
+{"utterance": "blaas de kalenderkaars uit", "lang": "nl-NL", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "blow.intent", "machine_generated": true}
+{"utterance": "steek een kaars aan", "lang": "nl-NL", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "candle.intent", "machine_generated": true}
+{"utterance": "steek een kaars aan voor mij", "lang": "nl-NL", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "candle.intent", "machine_generated": true}
+{"utterance": "steek een kaars aan voor ons", "lang": "nl-NL", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "candle.intent", "machine_generated": true}
+{"utterance": "welke schermbeveiligingen heb je", "lang": "nl-NL", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "wat kun je als schermbeveiliging tonen", "lang": "nl-NL", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "welke schermbeveiligingen zijn er", "lang": "nl-NL", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "list.intent", "machine_generated": true}
+{"utterance": "zet de schermbeveiliging uit", "lang": "nl-NL", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "geen schermbeveiliging", "lang": "nl-NL", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "schakel de schermbeveiliging uit", "lang": "nl-NL", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "off.intent", "machine_generated": true}
+{"utterance": "zet de schermbeveiliging aan", "lang": "nl-NL", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "schakel de schermbeveiliging in", "lang": "nl-NL", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "ik wil een schermbeveiliging", "lang": "nl-NL", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "on.intent", "machine_generated": true}
+{"utterance": "tijd voor hygge", "lang": "nl-NL", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "show.intent", "machine_generated": true}
+{"utterance": "laten we het gezellig maken", "lang": "nl-NL", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "show.intent", "machine_generated": true}
+{"utterance": "toon de schermbeveiliging", "lang": "nl-NL", "skill_id": "ovos-skill-hygge.emkay-voice", "intent_label": "show.intent", "machine_generated": true}
