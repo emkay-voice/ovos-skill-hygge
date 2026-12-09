@@ -1,4 +1,4 @@
-# <img src='icon.png' card_color='#7A3E48' width='50' height='50' style='vertical-align:bottom'/> Hygge
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-hygge/main/icon.png' card_color='#7A3E48' width='50' height='50' style='vertical-align:bottom'/> Hygge
 
 **Something cosy on the screen when nothing else is going on.** After a few quiet minutes the screen
 shows a scene – the fish from xfishtank, a candle, the calendar candle, the advent wreath, snow,
@@ -9,7 +9,7 @@ you speak to the assistant, or another skill wants the screen, it steps aside. M
 *Hygge* (Danish, said "HOO-geh") is the feeling of a warm, quiet, cosy moment – candles lit, rain
 outside, nowhere you need to be. That is what this skill tries to put on the screen.
 
-![The scenes](docs/scenes.jpg)
+![The scenes](https://raw.githubusercontent.com/emkay-voice/ovos-skill-hygge/main/docs/scenes.jpg)
 
 ## Examples
 
