@@ -21,6 +21,22 @@
 //   blown    the candle is blown out: smoke, then dark
 //   christmas  before Christmas (Father Christmas flies by in the snow)
 "use strict";
+
+// A tap asks to listen, as a tap on the face does. This page is an iframe of
+// its own inside the screen, so its taps don't reach the screen around it;
+// it says so instead, with the bus message that starts listening (Emkay's
+// screen listens for it; a screen that doesn't know it just ignores it).
+(() => {
+  let down = null;
+  addEventListener("pointerdown", (e) => { down = { x: e.clientX, y: e.clientY, t: e.timeStamp }; });
+  addEventListener("pointerup", (e) => {
+    const d = down;
+    down = null;
+    if (!d || e.timeStamp - d.t > 500 || Math.hypot(e.clientX - d.x, e.clientY - d.y) > 12) return;
+    if (parent !== window) parent.postMessage({ type: "mycroft.mic.listen" }, "*");
+  });
+})();
+
 const PARAMS = /*PARAMS*/{"scenes": ["candle"], "change": 0, "advent": 4, "day": 1, "blown": false, "christmas": true}/*END*/;
 const SCENES = {};
 
