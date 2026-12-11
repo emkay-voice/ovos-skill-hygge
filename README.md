@@ -50,7 +50,10 @@ playing. A skill that keeps the screen – the exercise coach during a workout, 
 it back until it lets go of the screen.
 
 It goes the moment the wake word is heard, something is said or spoken, or another skill shows a
-page. Then the quiet minutes start again.
+page. Then the quiet minutes start again. A tap on the screen starts listening, as a tap on the face
+does: the scenes are an HTML page in a frame of their own, so the page asks the screen around it
+(`parent.postMessage({type: "mycroft.mic.listen"})`) – Emkay's screen listens for that; elsewhere
+it does nothing.
 
 ## Settings
 
