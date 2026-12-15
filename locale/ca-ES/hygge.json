@@ -94,6 +94,16 @@
     "rellotge de bornholm"
    ],
    "text": "L'esfera pintada d'un vell rellotge de Bornholm, que dona l'hora."
+  },
+  "clock": {
+   "name": "el rellotge de l'Emkay",
+   "names": [
+    "rellotge emkay",
+    "rellotge de l'emkay",
+    "rellotge digital",
+    "rellotge gran"
+   ],
+   "text": "El rellotge de l'Emkay: l'hora, la data i el temps de fora, gran i tranquil."
   }
  },
  "say": {

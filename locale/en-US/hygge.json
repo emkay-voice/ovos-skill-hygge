@@ -96,6 +96,16 @@
     "bornholm clock"
    ],
    "text": "The painted face of an old Bornholm clock, showing the time."
+  },
+  "clock": {
+   "name": "Emkay's clock",
+   "names": [
+    "emkay clock",
+    "emkay's clock",
+    "digital clock",
+    "big clock"
+   ],
+   "text": "Emkay's own clock: the time, the date and the weather outside, big and calm."
   }
  },
  "say": {

@@ -94,6 +94,16 @@
     "klokka"
    ],
    "text": "Den malte urskiven på et gammelt bornholmerur, som viser hva klokka er."
+  },
+  "clock": {
+   "name": "Emkays klokke",
+   "names": [
+    "emkay klokke",
+    "emkays klokke",
+    "digital klokke",
+    "den store klokka"
+   ],
+   "text": "Emkays egen klokke: tiden, datoen og været ute, stort og rolig."
   }
  },
  "say": {

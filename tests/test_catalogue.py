@@ -39,7 +39,7 @@ def test_the_calendar_candle_is_for_the_days_before_christmas():
 def test_in_season():
     summer, december, january = D(2026, 7, 1), D(2026, 12, 10), D(2027, 1, 10)
     assert catalogue.choose(summer) == ["xfishtank", "aquarium", "candle", "rain", "night_sky",
-                                        "lava_lamp", "grandfather_clock"]
+                                        "lava_lamp", "grandfather_clock", "clock"]
     assert {"calendar_candle", "advent_wreath", "snow", "aurora"} <= set(catalogue.choose(december))
     assert "calendar_candle" not in catalogue.choose(january) and "snow" in catalogue.choose(january)
 
@@ -61,7 +61,7 @@ def test_the_page_holds_the_scenes_and_their_parameters():
     assert "/*SCENES*/" not in html and "/*PARAMS*/" not in html
     assert "SCENES.advent_wreath =" in html and "SCENES.snow =" in html and "SCENES.candle =" not in html
     assert _params(html) == {"scenes": ["advent_wreath", "snow"], "change": 600, "advent": 3, "day": 13,
-                             "blown": False, "christmas": True}
+                             "blown": False, "christmas": True, "lang": "en-US", "hour12": False, "weather": None}
 
 
 def test_after_christmas_no_father_christmas():
@@ -84,3 +84,19 @@ def test_every_scene_has_its_script_and_picture():
         assert f"SCENES.{name} = " in (ROOT / "scenes" / f"{name}.js").read_text()
         assert (ROOT / "images" / f"{name}.jpg").is_file()
     assert set(catalogue.CANDLES) <= set(catalogue.SCENES)
+
+
+def test_emkays_clock_gets_the_language_hours_and_weather():
+    weather = {"temp": 3.4, "code": 3, "day": True, "place": "Kvistgård", "unit": "celsius"}
+    html = catalogue.page(["clock"], datetime.date(2026, 12, 15), lang="da-DK", hour12=False, weather=weather)
+    assert "SCENES.clock" in html
+    assert '"lang": "da-DK"' in html and '"hour12": false' in html and "Kvistg" in html
+    assert '"weather": null' in catalogue.page(["clock"], datetime.date(2026, 12, 15))
+
+
+def test_a_small_device_gets_only_the_clock_by_itself():
+    day = datetime.date(2026, 12, 15)
+    assert catalogue.choose(day, "auto", light=True) == ["clock"]
+    assert catalogue.choose(day, "aquarium", light=True) == ["clock"]
+    assert catalogue.choose(day, "clock", light=True) == ["clock"]
+    assert "every: 1000" in (catalogue.HERE / "clock.js").read_text()

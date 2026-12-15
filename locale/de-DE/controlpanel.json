@@ -24,5 +24,8 @@
  "hygge.scene.night_sky": "Den Sternenhimmel",
  "hygge.scene.aurora": "Das Polarlicht",
  "hygge.scene.lava_lamp": "Die Lavalampe",
- "hygge.scene.grandfather_clock": "Die alte Uhr"
+ "hygge.scene.grandfather_clock": "Die alte Uhr",
+ "hygge.scene.clock": "Emkays Uhr",
+ "hygge.clock_weather": "Das Wetter draußen auf Emkays Uhr zeigen",
+ "hygge.clock_weather_hint": "Nur die Koordinaten des Geräts gehen an Open-Meteo, und nur wenn es online ist."
 }

@@ -24,5 +24,8 @@
  "hygge.scene.night_sky": "Le ciel étoilé",
  "hygge.scene.aurora": "Les aurores boréales",
  "hygge.scene.lava_lamp": "La lampe à lave",
- "hygge.scene.grandfather_clock": "La vieille horloge"
+ "hygge.scene.grandfather_clock": "La vieille horloge",
+ "hygge.scene.clock": "L'horloge d'Emkay",
+ "hygge.clock_weather": "Afficher la météo dehors sur l'horloge d'Emkay",
+ "hygge.clock_weather_hint": "Seules les coordonnées de l'appareil vont à Open-Meteo, et seulement s'il est en ligne."
 }

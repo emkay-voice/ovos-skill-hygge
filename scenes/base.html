@@ -160,9 +160,11 @@ const H = {
   }
   if (PARAMS.change > 0 && names.length > 1) setInterval(next, PARAMS.change * 1000);
 
+  // A scene that changes slowly says how often it needs drawing (`every`, in ms): Emkay's clock once a
+  // second, so a phone isn't kept busy 30 times a second for a clock.
   function frame(now) {
     requestAnimationFrame(frame);
-    if (now - last < 32) return;
+    if (now - last < (scene.every || 32)) return;
     const dt = Math.min(0.1, (now - last) / 1000);
     last = now;
     const t = (now - started) / 1000;

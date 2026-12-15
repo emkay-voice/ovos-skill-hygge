@@ -24,5 +24,8 @@
  "hygge.scene.night_sky": "The night sky",
  "hygge.scene.aurora": "The northern lights",
  "hygge.scene.lava_lamp": "The lava lamp",
- "hygge.scene.grandfather_clock": "The old clock"
+ "hygge.scene.grandfather_clock": "The old clock",
+ "hygge.scene.clock": "Emkay's clock",
+ "hygge.clock_weather": "Show the weather outside on Emkay's clock",
+ "hygge.clock_weather_hint": "Only your device's coordinates go to Open-Meteo, and only when it is online."
 }

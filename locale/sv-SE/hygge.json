@@ -94,6 +94,16 @@
     "uret"
    ],
    "text": "Den målade urtavlan på ett gammalt bornholmsur, som visar vad klockan är."
+  },
+  "clock": {
+   "name": "Emkays klocka",
+   "names": [
+    "emkay klocka",
+    "emkays klocka",
+    "digital klocka",
+    "stora klockan"
+   ],
+   "text": "Emkays egen klocka: tiden, datumet och vädret ute, stort och lugnt."
   }
  },
  "say": {

@@ -94,6 +94,16 @@
     "uret"
    ],
    "text": "Den malede urskive på et gammelt bornholmerur, der viser hvad klokken er."
+  },
+  "clock": {
+   "name": "Emkays ur",
+   "names": [
+    "emkay ur",
+    "emkays ur",
+    "digitalt ur",
+    "det store ur"
+   ],
+   "text": "Emkays eget ur: klokken, datoen og vejret udenfor, stort og roligt."
   }
  },
  "say": {

@@ -94,6 +94,16 @@
     "orologio di bornholm"
    ],
    "text": "Il quadrante dipinto di un vecchio orologio di Bornholm, che segna l'ora."
+  },
+  "clock": {
+   "name": "l'orologio di Emkay",
+   "names": [
+    "orologio emkay",
+    "orologio di emkay",
+    "orologio digitale",
+    "orologio grande"
+   ],
+   "text": "L'orologio di Emkay: l'ora, la data e il tempo fuori, grande e tranquillo."
   }
  },
  "say": {

@@ -94,6 +94,16 @@
     "reloxo de bornholm"
    ],
    "text": "A esfera pintada dun vello reloxo de Bornholm, que dá a hora."
+  },
+  "clock": {
+   "name": "o reloxo de Emkay",
+   "names": [
+    "reloxo emkay",
+    "reloxo de emkay",
+    "reloxo dixital",
+    "reloxo grande"
+   ],
+   "text": "O reloxo de Emkay: a hora, a data e o tempo de fóra, grande e tranquilo."
   }
  },
  "say": {
