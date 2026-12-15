@@ -94,6 +94,16 @@
     "bornholmklok"
    ],
    "text": "De beschilderde wijzerplaat van een oude Bornholmse klok, die de tijd aangeeft."
+  },
+  "clock": {
+   "name": "de klok van Emkay",
+   "names": [
+    "emkay klok",
+    "klok van emkay",
+    "digitale klok",
+    "grote klok"
+   ],
+   "text": "Emkays eigen klok: de tijd, de datum en het weer buiten, groot en rustig."
   }
  },
  "say": {

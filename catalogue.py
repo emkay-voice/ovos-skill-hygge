@@ -36,6 +36,7 @@ SCENES = {
     "aurora": (10, 11, 12, 1, 2, 3),
     "lava_lamp": (),
     "grandfather_clock": (),
+    "clock": (),
 }
 
 #: scripts a scene needs besides its own
@@ -87,9 +88,11 @@ def choose(day, wanted="auto", allowed=None):
     return names or [n for n in SCENES if not SCENES[n]]
 
 
-def page(names, day, change_seconds=0, blown=False):
+def page(names, day, change_seconds=0, blown=False, lang="en-US", hour12=False, weather=None):
     """The whole page: the shared runner, the scenes' scripts and the
-    parameters, as one HTML text for SYSTEM_HtmlFrame."""
+    parameters, as one HTML text for SYSTEM_HtmlFrame. Emkay's clock writes
+    the time and date in `lang` (12 hours with AM/PM when `hour12`) and shows
+    `weather` (see the skill's _weather) when it is known."""
     params = {
         "scenes": list(names),
         "change": int(change_seconds),
@@ -101,6 +104,9 @@ def page(names, day, change_seconds=0, blown=False):
         # Father Christmas flies by only until Christmas Eve; after that a
         # snowman stands in the snow
         "christmas": day.month == 11 or (day.month == 12 and day.day <= 24),
+        "lang": lang,
+        "hour12": bool(hour12),
+        "weather": weather,
     }
     base = (HERE / "base.html").read_text(encoding="utf-8")
     scripts = [part for n in names for part in NEEDS.get(n, ()) + (n,)]

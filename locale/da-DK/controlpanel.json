@@ -24,5 +24,8 @@
  "hygge.scene.night_sky": "Stjernehimlen",
  "hygge.scene.aurora": "Nordlyset",
  "hygge.scene.lava_lamp": "Lavalampen",
- "hygge.scene.grandfather_clock": "Bornholmeruret"
+ "hygge.scene.grandfather_clock": "Bornholmeruret",
+ "hygge.scene.clock": "Emkays ur",
+ "hygge.clock_weather": "Vis vejret udenfor på Emkays ur",
+ "hygge.clock_weather_hint": "Kun enhedens koordinater sendes til Open-Meteo, og kun når den er online."
 }

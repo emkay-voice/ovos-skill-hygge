@@ -24,5 +24,8 @@
  "hygge.scene.night_sky": "O ceo estrelado",
  "hygge.scene.aurora": "A aurora boreal",
  "hygge.scene.lava_lamp": "A lámpada de lava",
- "hygge.scene.grandfather_clock": "O reloxo antigo"
+ "hygge.scene.grandfather_clock": "O reloxo antigo",
+ "hygge.scene.clock": "O reloxo de Emkay",
+ "hygge.clock_weather": "Amosar o tempo de fóra no reloxo de Emkay",
+ "hygge.clock_weather_hint": "Só as coordenadas do dispositivo van a Open-Meteo, e só cando está en liña."
 }

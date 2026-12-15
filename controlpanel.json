@@ -68,7 +68,7 @@
      "name": "scene",
      "label": "hygge.scene",
      "type": "select",
-     "default": "auto",
+     "default": "clock",
      "hint": "hygge.scene_hint",
      "options": [
       {
@@ -118,6 +118,10 @@
       {
        "value": "grandfather_clock",
        "label": "hygge.scene.grandfather_clock"
+      },
+      {
+       "value": "clock",
+       "label": "hygge.scene.clock"
       }
      ]
     },
@@ -129,6 +133,13 @@
      "min": 1,
      "max": 120,
      "step": 1
+    },
+    {
+     "name": "clock_weather",
+     "label": "hygge.clock_weather",
+     "type": "checkbox",
+     "default": true,
+     "hint": "hygge.clock_weather_hint"
     }
    ]
   }

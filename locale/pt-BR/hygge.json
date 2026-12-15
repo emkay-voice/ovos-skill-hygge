@@ -94,6 +94,16 @@
     "relógio de bornholm"
    ],
    "text": "O mostrador pintado de um velho relógio de Bornholm, mostrando as horas."
+  },
+  "clock": {
+   "name": "o relógio do Emkay",
+   "names": [
+    "relógio emkay",
+    "relógio do emkay",
+    "relógio digital",
+    "relógio grande"
+   ],
+   "text": "O relógio do Emkay: a hora, a data e o tempo lá fora, grande e calmo."
   }
  },
  "say": {

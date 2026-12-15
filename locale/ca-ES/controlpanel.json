@@ -24,5 +24,8 @@
  "hygge.scene.night_sky": "El cel estrellat",
  "hygge.scene.aurora": "L'aurora boreal",
  "hygge.scene.lava_lamp": "El llum de lava",
- "hygge.scene.grandfather_clock": "El rellotge antic"
+ "hygge.scene.grandfather_clock": "El rellotge antic",
+ "hygge.scene.clock": "El rellotge de l'Emkay",
+ "hygge.clock_weather": "Mostra el temps de fora al rellotge de l'Emkay",
+ "hygge.clock_weather_hint": "Només les coordenades del dispositiu van a Open-Meteo, i només quan està en línia."
 }

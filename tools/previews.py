@@ -1,6 +1,6 @@
 """The control panel's pictures of the scenes, taken from the scenes themselves.
 
-    python tools/previews.py path/to/chrome
+    python tools/previews.py path/to/chrome [scene ...]
 
 (the full Chrome or Chromium, not chrome-headless-shell: the shell leaves the
 heavier scenes black)
@@ -21,6 +21,8 @@ ROOT = Path(__file__).resolve().parent.parent
 SIZE = (480, 300)
 #: a day when every scene is in season and the wreath has three candles lit
 DAY = datetime.date(2026, 12, 15)
+#: Emkay's clock is shown with the weather outside, as it is when the device is online
+EXTRA = {"clock": {"weather": {"temp": 3.4, "code": 3, "day": True, "place": "Kvistgård", "unit": "celsius"}}}
 
 
 def catalogue():
@@ -48,15 +50,16 @@ def shoot(chrome, html, out, seconds):
         shot.save(out, "JPEG", quality=82, optimize=True)
 
 
-def main(chrome):
+def main(chrome, only=None):
     c = catalogue()
     (ROOT / "images").mkdir(exist_ok=True)
     shots = []
     for name in c.SCENES:
         out = ROOT / "images" / f"{name}.jpg"
-        shoot(chrome, c.page([name], DAY), out, 6)
+        if only is None or name in only:
+            shoot(chrome, c.page([name], DAY, **EXTRA.get(name, {})), out, 6)
+            print(name)
         shots.append(Image.open(out))
-        print(name)
     # all of them together, four to a row, for the README
     cols, w, h = 4, SIZE[0] // 2, SIZE[1] // 2
     rows = (len(shots) + cols - 1) // cols
@@ -68,4 +71,5 @@ def main(chrome):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    # python tools/previews.py CHROME [scene ...]: only those scenes again (the sheet from all)
+    main(sys.argv[1], set(sys.argv[2:]) or None)

@@ -96,6 +96,16 @@
     "Bornholmer Uhr"
    ],
    "text": "Das bemalte Zifferblatt einer alten Bornholmer Uhr, das die Uhrzeit zeigt."
+  },
+  "clock": {
+   "name": "Emkays Uhr",
+   "names": [
+    "emkay uhr",
+    "emkays uhr",
+    "digitaluhr",
+    "große uhr"
+   ],
+   "text": "Emkays eigene Uhr: Uhrzeit, Datum und das Wetter draußen, groß und ruhig."
   }
  },
  "say": {

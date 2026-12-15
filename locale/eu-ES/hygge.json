@@ -91,6 +91,16 @@
     "bornholmeko erlojua"
    ],
    "text": "Bornholmeko erloju zahar baten esfera margotua, ordua erakusten."
+  },
+  "clock": {
+   "name": "Emkayren erlojua",
+   "names": [
+    "emkay erlojua",
+    "emkayren erlojua",
+    "erloju digitala",
+    "erloju handia"
+   ],
+   "text": "Emkayren erlojua: ordua, data eta kanpoko eguraldia, handi eta lasai."
   }
  },
  "say": {

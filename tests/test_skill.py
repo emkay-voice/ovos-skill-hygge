@@ -11,12 +11,18 @@ def quiet(skill, minutes):
     skill._check()
 
 
-def test_after_quiet_minutes_a_scene_comes(skill):
+def test_after_quiet_minutes_emkays_clock_comes(skill):
     quiet(skill, 4)
     assert skill.pages == []
     quiet(skill, 1.5)
+    assert len(skill.pages) == 1 and "SCENES.clock =" in skill.pages[0]
+    assert skill._shown == ["clock"] and skill.said == []
+
+
+def test_in_season_the_scenes_for_the_time_of_year_come(skill):
+    skill.settings["scene"] = "auto"
+    quiet(skill, 5.5)
     assert len(skill.pages) == 1 and "SCENES.advent_wreath =" in skill.pages[0]
-    assert skill._shown and skill.said == []
 
 
 def test_it_steps_aside_when_someone_speaks(skill):
@@ -91,7 +97,7 @@ def test_the_longest_name_wins(skill):
 
 def test_list_and_switch_off(skill):
     skill.handle_list(utterance("what screensavers do you have"))
-    assert skill.said[0].startswith("I can show xfishtank, the aquarium") and " and the old clock." in skill.said[0]
+    assert skill.said[0].startswith("I can show xfishtank, the aquarium") and " and Emkay's clock." in skill.said[0]
     skill.handle_off(utterance("turn off the screensaver"))
     quiet(skill, 60)
     assert skill.pages == [] and skill.settings["enabled"] is False
@@ -112,3 +118,38 @@ def test_the_control_panel(skill):
     assert skill.settings["scene"] == "snow"
     skill.bus.emit(Message("ovos.hygge.hide"))
     assert skill._shown is None
+
+
+def test_emkays_clock_shows_the_weather_when_it_can(skill, monkeypatch):
+    import requests
+    asked = []
+
+    class Answer:
+        def json(self):
+            return {"current": {"temperature_2m": 3.4, "weather_code": 3, "is_day": 1}}
+
+    def get(url, timeout):
+        asked.append(url)
+        return Answer()
+    monkeypatch.setattr(requests, "get", get)
+    monkeypatch.setattr(type(skill), "location", property(
+        lambda s: {"coordinate": {"latitude": 55.99, "longitude": 12.48}, "city": {"name": "Kvistgård"}}))
+    skill.bus.emit(Message("ovos.hygge.show", {"id": "clock"}))
+    assert "SCENES.clock" in skill.pages[-1] and '"temp": 3.4' in skill.pages[-1]
+    assert "latitude=55.99" in asked[0] and "Kvistg" not in asked[0]     # only the coordinates go out
+    skill.bus.emit(Message("ovos.hygge.show", {"id": "clock"}))
+    assert len(asked) == 1                                                # kept a while
+
+
+def test_emkays_clock_goes_without_weather_offline_or_when_switched_off(skill, monkeypatch):
+    import requests
+
+    def offline(url, timeout):
+        raise requests.ConnectionError("local only")
+    monkeypatch.setattr(requests, "get", offline)
+    monkeypatch.setattr(type(skill), "location", property(lambda s: {"coordinate": {"latitude": 55.99, "longitude": 12.48}}))
+    skill.bus.emit(Message("ovos.hygge.show", {"id": "clock"}))
+    assert '"weather": null' in skill.pages[-1]
+    skill.settings["clock_weather"] = False
+    skill._weather_cache = (None, -10 ** 9)
+    assert skill._weather() is None

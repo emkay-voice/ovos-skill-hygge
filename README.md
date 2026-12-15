@@ -1,7 +1,7 @@
 # <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-hygge/main/icon.png' card_color='#7A3E48' width='50' height='50' style='vertical-align:bottom'/> Hygge
 
 **Something cosy on the screen when nothing else is going on.** After a few quiet minutes the screen
-shows a scene – the fish from xfishtank, a candle, the calendar candle, the advent wreath, snow,
+shows Emkay's clock – the time, the date and the weather outside – or, if you like, a scene: the fish from xfishtank, a candle, the calendar candle, the advent wreath, snow,
 rain on the window, the night sky, the northern lights, lava or an old clock face – and the moment
 you speak to the assistant, or another skill wants the screen, it steps aside. Made for
 [Emkay](https://emkay.ai), works on any OpenVoiceOS with a screen that can show web pages.
@@ -41,6 +41,7 @@ outside, nowhere you need to be. That is what this skill tries to put on the scr
 | **The northern lights** | Green and violet curtains over a still lake, mirrored in the water. October to March. |
 | **The lava lamp** | The whole screen is the lamp: warm wax rising, merging and sinking again. |
 | **The old clock** | The painted face and the top of an old Bornholm clock, showing the time. |
+| **Emkay's clock** | The time, big and calm, the date, and the weather outside – in Emkay's own look. The colon breathes in Emkay's blue. The default. |
 
 ## When it comes, and when it goes
 
@@ -61,9 +62,13 @@ In the control panel (Hygge, under Everyday), and by voice where it says so:
 
 - **Show a screensaver when it's quiet** – on or off ("turn off the screensaver").
 - **Quiet minutes before it comes** – 5 to begin with.
-- **Which scene** – *In season* (the default) changes between the scenes for the time of year; or
-  always one scene. The panel shows every scene with its picture, to show it now or to keep.
+- **Which scene** – *Emkay's clock* (the default); *In season*, which changes between the scenes for
+  the time of year; or always one scene. The panel shows every scene with its picture, to show it now or to keep.
 - **Minutes before the next scene** – how long each scene stays when it changes.
+- **Show the weather outside on Emkay's clock** – on to begin with. The skill asks
+  [Open-Meteo](https://open-meteo.com) (no account, no key) for the weather at the device's
+  coordinates – only those go out – and keeps the answer 20 minutes. Offline, or when Emkay keeps to
+  the device ("local only"), the clock just shows no weather.
 
 ## How it works
 

@@ -24,5 +24,8 @@
  "hygge.scene.night_sky": "De sterrenhemel",
  "hygge.scene.aurora": "Het noorderlicht",
  "hygge.scene.lava_lamp": "De lavalamp",
- "hygge.scene.grandfather_clock": "De oude klok"
+ "hygge.scene.grandfather_clock": "De oude klok",
+ "hygge.scene.clock": "De klok van Emkay",
+ "hygge.clock_weather": "Het weer buiten op de klok van Emkay tonen",
+ "hygge.clock_weather_hint": "Alleen de coördinaten van je apparaat gaan naar Open-Meteo, en alleen als het online is."
 }

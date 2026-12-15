@@ -95,6 +95,16 @@
     "horloge de bornholm"
    ],
    "text": "Le cadran peint d'une vieille horloge de Bornholm, qui donne l'heure."
+  },
+  "clock": {
+   "name": "l'horloge d'Emkay",
+   "names": [
+    "horloge emkay",
+    "horloge d'emkay",
+    "horloge numérique",
+    "grande horloge"
+   ],
+   "text": "L'horloge d'Emkay : l'heure, la date et la météo dehors, en grand et au calme."
   }
  },
  "say": {

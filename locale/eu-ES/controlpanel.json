@@ -24,5 +24,8 @@
  "hygge.scene.night_sky": "Zeru izartsua",
  "hygge.scene.aurora": "Iparraldeko argiak",
  "hygge.scene.lava_lamp": "Laba-lanpara",
- "hygge.scene.grandfather_clock": "Erloju zaharra"
+ "hygge.scene.grandfather_clock": "Erloju zaharra",
+ "hygge.scene.clock": "Emkayren erlojua",
+ "hygge.clock_weather": "Erakutsi kanpoko eguraldia Emkayren erlojuan",
+ "hygge.clock_weather_hint": "Gailuaren koordenatuak bakarrik doaz Open-Meteora, eta linean dagoenean bakarrik."
 }

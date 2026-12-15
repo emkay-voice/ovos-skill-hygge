@@ -39,9 +39,16 @@ BUS = "ovos.hygge."
 DEFAULTS = {
     "enabled": True,
     "idle_minutes": 5,
-    "scene": "auto",
+    # Emkay's clock unless chosen otherwise; "auto" changes with the seasons
+    "scene": "clock",
     "change_minutes": 15,
+    "clock_weather": True,
 }
+#: the weather on Emkay's clock is fetched again after this long (seconds)
+WEATHER_SECONDS = 20 * 60
+#: Open-Meteo: no key, and only the coordinates go out
+WEATHER_URL = ("https://api.open-meteo.com/v1/forecast?latitude={lat}&longitude={lon}"
+               "&current=temperature_2m,weather_code,is_day&temperature_unit={unit}")
 #: how often the skill looks whether it is quiet enough (seconds)
 CHECK_SECONDS = 20
 #: a blown-out candle smokes this long before the screen goes back
@@ -63,7 +70,8 @@ class HyggeSkill(OVOSSkill):
 
     @classproperty
     def runtime_requirements(self):
-        # the scenes are drawn on the device: no network at any time
+        # the scenes are drawn on the device: no network needed (Emkay's clock
+        # shows the weather outside when it can, and goes without it otherwise)
         return RuntimeRequirements(
             internet_before_load=False, network_before_load=False,
             requires_internet=False, requires_network=False,
@@ -78,6 +86,7 @@ class HyggeSkill(OVOSSkill):
         self._playing = False                    # media is playing: no scenes over it
         self._holding = {}                       # skills holding the screen: skill_id -> until
         self._timer = None
+        self._weather_cache = (None, -WEATHER_SECONDS)   # (weather, when)
         self._lock = threading.Lock()
         super().__init__(*args, **kwargs)
 
@@ -209,7 +218,10 @@ class HyggeSkill(OVOSSkill):
             scenes = catalogue.choose(today, self._setting("scene"))
             random.shuffle(scenes)
         change = 0 if blown else self._minutes("change_minutes", 1, 240) * 60
-        html = catalogue.page(scenes, today, change_seconds=change, blown=blown)
+        hour12 = self.config_core.get("time_format", "full") == "half"
+        weather = self._weather() if "clock" in scenes else None
+        html = catalogue.page(scenes, today, change_seconds=change, blown=blown,
+                              lang=self.lang, hour12=hour12, weather=weather)
         with self._lock:
             self._shown = list(scenes)
             first_candle = next((s for s in scenes if s in catalogue.CANDLES), None)
@@ -217,6 +229,32 @@ class HyggeSkill(OVOSSkill):
                 self._last_candle = (first_candle, self._clock())
             self.gui.show_html(html, override_idle=True)
         self.bus.emit(Message(BUS + "shown", {"scenes": list(scenes), "blown": blown}))
+
+    def _weather(self):
+        """The weather outside for Emkay's clock: {temp, code, day, place, unit},
+        or None. Only the device's coordinates go to Open-Meteo, and only when the
+        setting allows it; without the network (offline, or Emkay's "local only")
+        the clock just shows no weather. Kept a while, so a clock shown again
+        doesn't ask again."""
+        if not self._flag("clock_weather"):
+            return None
+        cached, when = self._weather_cache
+        if self._clock() - when < WEATHER_SECONDS:
+            return cached
+        weather = None
+        try:
+            import requests
+            coord = self.location.get("coordinate", {})
+            lat, lon = coord.get("latitude"), coord.get("longitude")
+            if lat is not None and lon is not None:
+                unit = "fahrenheit" if self.config_core.get("system_unit") == "imperial" else "celsius"
+                now = requests.get(WEATHER_URL.format(lat=lat, lon=lon, unit=unit), timeout=5).json()["current"]
+                weather = {"temp": now["temperature_2m"], "code": now["weather_code"], "day": bool(now["is_day"]),
+                           "place": (self.location.get("city") or {}).get("name", ""), "unit": unit}
+        except Exception as e:   # offline, local only, or no answer: no weather on the clock
+            self.log.debug(f"no weather for the clock: {e}")
+        self._weather_cache = (weather, self._clock())
+        return weather
 
     def _hide(self):
         with self._lock:
