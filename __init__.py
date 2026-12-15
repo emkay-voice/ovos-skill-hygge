@@ -215,7 +215,7 @@ class HyggeSkill(OVOSSkill):
         and the time of year choose. The screen draws them itself."""
         today = self._today()
         if scenes is None:
-            scenes = catalogue.choose(today, self._setting("scene"))
+            scenes = catalogue.choose(today, self._setting("scene"), light=self._light())
             random.shuffle(scenes)
         change = 0 if blown else self._minutes("change_minutes", 1, 240) * 60
         hour12 = self.config_core.get("time_format", "full") == "half"
@@ -229,6 +229,12 @@ class HyggeSkill(OVOSSkill):
                 self._last_candle = (first_candle, self._clock())
             self.gui.show_html(html, override_idle=True)
         self.bus.emit(Message(BUS + "shown", {"scenes": list(scenes), "blown": blown}))
+
+    def _light(self):
+        """On a small device – Emkay Light (emkay.profile "light" in
+        mycroft.conf) – only Emkay's clock comes by itself: it is drawn once a
+        second, the other scenes 30 times. Asked for by name, any scene comes."""
+        return (self.config_core.get("emkay") or {}).get("profile") == "light"
 
     def _weather(self):
         """The weather outside for Emkay's clock: {temp, code, day, place, unit},

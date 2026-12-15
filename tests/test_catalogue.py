@@ -92,3 +92,11 @@ def test_emkays_clock_gets_the_language_hours_and_weather():
     assert "SCENES.clock" in html
     assert '"lang": "da-DK"' in html and '"hour12": false' in html and "Kvistg" in html
     assert '"weather": null' in catalogue.page(["clock"], datetime.date(2026, 12, 15))
+
+
+def test_a_small_device_gets_only_the_clock_by_itself():
+    day = datetime.date(2026, 12, 15)
+    assert catalogue.choose(day, "auto", light=True) == ["clock"]
+    assert catalogue.choose(day, "aquarium", light=True) == ["clock"]
+    assert catalogue.choose(day, "clock", light=True) == ["clock"]
+    assert "every: 1000" in (catalogue.HERE / "clock.js").read_text()

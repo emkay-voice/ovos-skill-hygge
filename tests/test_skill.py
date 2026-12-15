@@ -153,3 +153,12 @@ def test_emkays_clock_goes_without_weather_offline_or_when_switched_off(skill, m
     skill.settings["clock_weather"] = False
     skill._weather_cache = (None, -10 ** 9)
     assert skill._weather() is None
+
+
+def test_on_emkay_light_only_the_clock_comes_by_itself_but_a_scene_asked_for_does(skill):
+    skill.config_core["emkay"] = {"profile": "light"}
+    skill.settings["scene"] = "auto"
+    quiet(skill, 5.5)
+    assert "SCENES.clock =" in skill.pages[-1] and "SCENES.snow =" not in skill.pages[-1]
+    skill.bus.emit(Message("ovos.hygge.show", {"id": "aquarium"}))
+    assert "SCENES.aquarium =" in skill.pages[-1]

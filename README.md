@@ -41,7 +41,7 @@ outside, nowhere you need to be. That is what this skill tries to put on the scr
 | **The northern lights** | Green and violet curtains over a still lake, mirrored in the water. October to March. |
 | **The lava lamp** | The whole screen is the lamp: warm wax rising, merging and sinking again. |
 | **The old clock** | The painted face and the top of an old Bornholm clock, showing the time. |
-| **Emkay's clock** | The time, big and calm, the date, and the weather outside – in Emkay's own look. The colon breathes in Emkay's blue. The default. |
+| **Emkay's clock** | The time, big and calm, the date, and the weather outside – in Emkay's own look. Drawn once a second, so it costs a phone next to nothing. The default. |
 
 ## When it comes, and when it goes
 
@@ -55,6 +55,9 @@ page. Then the quiet minutes start again. A tap on the screen starts listening, 
 does: the scenes are an HTML page in a frame of their own, so the page asks the screen around it
 (`parent.postMessage({type: "mycroft.mic.listen"})`) – Emkay's screen listens for that; elsewhere
 it does nothing.
+
+On a small device – Emkay Light – only Emkay's clock comes by itself: the other scenes are drawn
+30 times a second, which a phone shouldn't do for nobody. Asked for by name, any scene still comes.
 
 ## Settings
 

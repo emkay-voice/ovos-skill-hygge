@@ -79,9 +79,17 @@ def in_season(name, day):
     return not months or day.month in months
 
 
-def choose(day, wanted="auto", allowed=None):
+#: the scenes a small device (Emkay Light) shows by itself: the ones drawn
+#: once a second, not 30 times
+LIGHT = ("clock",)
+
+
+def choose(day, wanted="auto", allowed=None, light=False):
     """The scenes to show, in turn. "auto": those in season (and allowed);
-    a scene's name: just that one, in season or not."""
+    a scene's name: just that one, in season or not. On a small device
+    (`light`) only the LIGHT ones come by themselves."""
+    if light and wanted not in LIGHT:
+        return list(LIGHT)
     if wanted in SCENES:
         return [wanted]
     names = [n for n in SCENES if (allowed is None or n in allowed) and in_season(n, day)]

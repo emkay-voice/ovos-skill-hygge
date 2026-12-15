@@ -1,7 +1,8 @@
 // Emkay's clock: the time, the date and the weather outside, in Emkay's own
-// look – near-black, white, a touch of blue – and nothing else. The colon
-// breathes once a second; the whole clock drifts a few pixels over the
-// hours (the runner's drift), so it never burns into a screen.
+// look – near-black, white, a touch of blue – and nothing else. It is drawn
+// once a second (`every`), so it costs a phone next to nothing; the whole
+// clock drifts a few pixels over the hours (the runner's drift), so it never
+// burns into a screen.
 SCENES.clock = (P) => {
   const lang = P.lang || undefined;
   const timeFmt = new Intl.DateTimeFormat(lang, { hour: "numeric", minute: "2-digit", hour12: !!P.hour12 });
@@ -23,6 +24,7 @@ SCENES.clock = (P) => {
   const font = (px, weight) => `${weight} ${Math.round(px)}px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif`;
   return {
     background: "#05070a",
+    every: 1000,
     draw(ctx, w, h, t) {
       const now = new Date();
       const parts = timeFmt.formatToParts(now);
@@ -31,7 +33,7 @@ SCENES.clock = (P) => {
       ctx.textBaseline = "alphabetic";
       ctx.textAlign = "left";
 
-      // the time, with the colon breathing; day period (AM/PM) small beside it
+      // the time, the colon in Emkay's blue; day period (AM/PM) small beside it
       const main = parts.filter((p) => p.type !== "dayPeriod" && !(p.type === "literal" && /^\s+$/.test(p.value)));
       const period = parts.find((p) => p.type === "dayPeriod");
       ctx.font = font(size, 200);
@@ -39,10 +41,9 @@ SCENES.clock = (P) => {
       ctx.font = font(size * 0.22, 400);
       const pw = period ? ctx.measureText(period.value).width + size * 0.08 : 0;
       let x = w / 2 - (widths.reduce((a, b) => a + b, 0) + pw) / 2;
-      const breath = 0.55 + 0.45 * Math.abs(Math.cos(Math.PI * (now.getMilliseconds() / 1000)));
       ctx.font = font(size, 200);
       main.forEach((p, i) => {
-        ctx.fillStyle = p.type === "literal" ? `rgba(34,167,240,${breath})` : "#ffffff";
+        ctx.fillStyle = p.type === "literal" ? "#22a7f0" : "#ffffff";
         ctx.fillText(p.value, x, cy);
         x += widths[i];
       });
