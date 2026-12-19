@@ -1,0 +1,32 @@
+# The bus messages this repo sends and hears – read by the Emkay technical manual
+# (emkay.ai/technical-manual), format: github.com/emkay-voice/design/blob/main/guide/bus.md
+
+emits:
+  ovos.hygge.hidden:
+    when: the hygge screen was taken off
+  ovos.hygge.shown:
+    when: 'put scenes on the screen: those asked for, or what the settings and the time of year choose'
+    data: '{blown, scenes}'
+listens:
+  gui.page.show:
+    does: another skill shows a page
+  mycroft.gui.screen.close:
+    does: a skill's page closed – starts counting the quiet time again
+  ovos.common_play.player.state:
+    does: follows whether the media player is playing
+  ovos.hygge.hide:
+    does: 'control panel: takes the hygge screen off'
+  ovos.hygge.scenes:
+    does: 'control panel: the scenes (fish, candles, advent wreath, snow …)'
+  ovos.hygge.show:
+    does: 'control panel: shows a scene now'
+  ovos.hygge.use:
+    does: 'control panel: which scenes are used'
+  recognizer_loop:record_begin:
+    does: 'someone talks to the assistant, or it speaks: not quiet any more, and the scene steps aside'
+  recognizer_loop:utterance:
+    does: 'someone talks to the assistant, or it speaks: not quiet any more, and the scene steps aside'
+  recognizer_loop:wakeword:
+    does: 'someone talks to the assistant, or it speaks: not quiet any more, and the scene steps aside'
+  speak:
+    does: 'someone talks to the assistant, or it speaks: not quiet any more, and the scene steps aside'
