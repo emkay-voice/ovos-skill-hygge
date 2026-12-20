@@ -28,6 +28,7 @@ import threading
 import time
 
 from ovos_bus_client.message import Message
+from ovos_bus_names import add_event_both, is_name
 from ovos_utils import classproperty
 from ovos_utils.process_utils import RuntimeRequirements
 from ovos_workshop.decorators import intent_handler
@@ -93,7 +94,7 @@ class HyggeSkill(OVOSSkill):
     def initialize(self):
         self._quiet_since = self._clock()
         for msg_type in ACTIVITY:
-            self.add_event(msg_type, self.handle_activity)
+            add_event_both(self, msg_type, self.handle_activity)   # and its ovos.* name, once
         self.add_event("gui.page.show", self.handle_page)
         self.add_event("mycroft.gui.screen.close", self.handle_page_closed)
         self.add_event("ovos.common_play.player.state", self.handle_player_state)
@@ -163,7 +164,7 @@ class HyggeSkill(OVOSSkill):
     def handle_activity(self, message):
         """Someone talks to the assistant, or it speaks: not quiet any more,
         and the scene steps aside."""
-        if message.msg_type == "speak" and message.context.get("skill_id") == self.skill_id:
+        if is_name(message.msg_type, "speak") and message.context.get("skill_id") == self.skill_id:
             return                                # our own words
         self._busy()
 

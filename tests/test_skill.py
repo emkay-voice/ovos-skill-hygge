@@ -1,4 +1,5 @@
 """The skill on a fake bus: quiet minutes, stepping aside, candles and the panel."""
+import pytest
 from ovos_bus_client.message import Message
 
 
@@ -33,9 +34,18 @@ def test_it_steps_aside_when_someone_speaks(skill):
     assert len(skill.pages) == 1                      # the quiet minutes start again
 
 
-def test_its_own_words_do_not_count(skill):
+@pytest.mark.parametrize("name", ["recognizer_loop:record_begin", "ovos.listener.record.started",
+                                  "recognizer_loop:utterance", "ovos.utterance.handle"])
+def test_it_steps_aside_under_the_old_and_the_ovos_names(skill, name):
+    quiet(skill, 6)
+    skill.bus.emit(Message(name, {}))
+    assert skill.released == 1 and skill._shown is None
+
+
+@pytest.mark.parametrize("name", ["speak", "ovos.utterance.speak"])
+def test_its_own_words_do_not_count(skill, name):
     skill.handle_candle(utterance("light a candle"))
-    skill.bus.emit(Message("speak", {"utterance": "x"}, {"skill_id": skill.skill_id}))
+    skill.bus.emit(Message(name, {"utterance": "x"}, {"skill_id": skill.skill_id}))
     assert skill.released == 0
 
 
